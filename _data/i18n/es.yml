@@ -1,0 +1,307 @@
+# Spanish strings (Spain) — mirrors en.yml key for key. Informal "tú", as in the app.
+
+meta:
+  home:
+    title: Budgetelo - Tu gestor de finanzas personales
+    description: Budgetelo es una app intuitiva de presupuesto personal para iOS y Android. Asigna tus ingresos a categorías, controla tus gastos y ve exactamente cuánto te queda.
+  faq:
+    title: Preguntas frecuentes - Budgetelo
+    description: Respuestas a las preguntas más habituales sobre Budgetelo - el plan gratuito y Premium, las cuentas, la seguridad de los datos y las funciones de la app.
+  privacy:
+    title: Política de privacidad - Budgetelo
+    heading: Política de privacidad
+  terms:
+    title: Condiciones del servicio - Budgetelo
+    heading: Condiciones del servicio
+  "404":
+    title: Página no encontrada - Budgetelo
+
+nav:
+  home_label: Inicio de Budgetelo
+  main_label: Principal
+  features: Funciones
+  how_it_works: Cómo funciona
+  faq: Preguntas
+  contact: Contacto
+  download: Descargar
+  cta: Descargar la app
+  theme_toggle: Cambiar modo oscuro
+  theme_to_light: Cambiar a modo claro
+  theme_to_dark: Cambiar a modo oscuro
+  menu: Menú
+  menu_close: Cerrar menú
+  language: Idioma
+
+banner:
+  text: Esta página también está disponible en español.
+  action: Leer en español
+  close: Cerrar
+
+footer:
+  tagline: Una forma tranquila y sencilla de planificar tu dinero - en iOS y Android.
+  product: Producto
+  company: Empresa
+  legal: Legal
+  privacy: Política de privacidad
+  terms: Condiciones del servicio
+
+store:
+  apple_small: Descárgalo en el
+  play_small: Disponible en
+
+legal:
+  last_modified: Última modificación
+  effective: Fecha de entrada en vigor
+  translation_notice: Esta traducción se ofrece solo a título informativo. Si difiere de la <a href="%EN%">versión en inglés</a>, prevalece la versión en inglés.
+
+home:
+  hero:
+    eyebrow: Presupuesto por sobres para iOS y Android
+    title: Tu dinero,
+    title_muted: con un plan.
+    lead: Budgetelo es una app intuitiva de presupuesto personal. Da una categoría a cada euro que ingresas, registra tus gastos al momento y sabe siempre exactamente cuánto te queda.
+    meta:
+      - Versión básica gratis
+      - Sin anuncios
+      - Sincronizado entre dispositivos
+
+  features:
+    eyebrow: Funciones
+    title: Cada cosa en su sitio
+    lead: "Budgetelo se basa en una idea sencilla: cada euro que tienes recibe una tarea. Así te ayuda la app a mantenerlo."
+    assign_title: Cada euro con su tarea
+    assign_text: Ve exactamente cuánto te queda por asignar este mes. Repártelo entre categorías tú mismo o con un toque gracias a la asignación automática, y mueve dinero entre categorías cuando cambien tus planes.
+    status_title: Sabe en qué punto estás
+    status_text: Fija un objetivo para cada categoría. Los colores muestran al instante qué está disponible, qué necesita más dinero y dónde te has pasado.
+    add_title: Añade una transacción en segundos
+    add_text: Un teclado grande, selección rápida de categoría, cuenta y beneficiario, y una vista previa de lo que quedará en la categoría.
+    charts_title: Mira a dónde va tu dinero
+    charts_text: Gráficos claros de ingresos y gastos, categorías, grupos y beneficiarios, para ver los patrones de un vistazo.
+    recurring_title: Transacciones recurrentes
+    recurring_text: Configura el alquiler, la nómina o las suscripciones una vez y deja que se repitan según el calendario.
+    widget_title: Widget de pantalla de inicio
+    widget_text: Consulta tu saldo y lo que queda por asignar sin abrir la app.
+    lock_title: Bloqueo de aplicación
+    lock_text: Tu presupuesto sigue siendo privado, aunque otra persona coja tu móvil.
+    sync_title: Sincronización en la nube
+    sync_text: Tus datos se guardan automáticamente y están disponibles en todos tus dispositivos.
+
+  analysis:
+    eyebrow: Análisis
+    title: Mira a dónde va realmente tu dinero
+    lead: "Detecta patrones de un vistazo: lo que ganas, lo que gastas y qué categorías y beneficiarios se llevan la mayor parte."
+    list:
+      - Ingresos y gastos de cada mes
+      - Comparación con el mes anterior
+      - Desglose por categoría, grupo y beneficiario
+      - Estructura del gasto en todo tu presupuesto
+    note: Los informes del mes actual son gratis. El historial completo viene con Budgetelo Premium.
+
+  how:
+    eyebrow: Cómo funciona
+    title: Listo en pocos minutos
+    steps:
+      - title: Descarga y empieza
+        text: Consigue la app en tu tienda y empieza ya - con una cuenta para sincronizar tus dispositivos, o sin ella.
+      - title: Prepara tu presupuesto
+        text: Empieza con una plantilla o crea tus propias categorías y fija un objetivo para cada una.
+      - title: Registra y ahorra
+        text: Anota tus gastos, sigue tu progreso y mira cómo crecen tus ahorros.
+
+  security:
+    eyebrow: Seguridad
+    title: Tus datos son tuyos
+    lead: Tus datos financieros son nuestra máxima prioridad. Usamos cifrado de última generación para mantener tu información segura y privada.
+    encryption_title: Cifrado AES-256
+    encryption_text: Cifrados en tránsito y en reposo.
+    selling_title: No vendemos datos
+    selling_text: Nunca vendemos tus datos ni los usamos para publicidad.
+    backup_title: Copia segura en la nube
+    backup_text: Reinstala, inicia sesión y todo estará donde lo dejaste.
+
+  faq:
+    title: Preguntas frecuentes
+    cta: Ver todas las preguntas
+    items:
+      - q: ¿Budgetelo es gratis?
+        a: Sí - el presupuesto del día a día es gratis y sin anuncios. Budgetelo Premium es una suscripción opcional que elimina los límites del plan gratuito y añade el historial completo de análisis, el planificador de pago de deudas, la copia en la nube y todos los temas.
+      - q: ¿Necesito una cuenta?
+        a: No - puedes empezar sin cuenta y tus datos se quedan en tu móvil. Crea una cuenta cuando quieras para hacer copia de seguridad y sincronizar entre dispositivos.
+      - q: ¿Puedo conectar mi banco?
+        a: Apostamos por la entrada manual para darte control total y la máxima privacidad de tus datos.
+
+  download:
+    title: Empieza hoy
+    text: Descarga Budgetelo y toma el control de tus finanzas.
+
+  contact:
+    title: ¿Tienes preguntas o necesitas ayuda?
+    text: Si tienes algún problema u otra pregunta, escríbenos - estamos aquí para ayudarte.
+
+  mock:
+    home_aria: Pantalla de inicio de Budgetelo con un saldo total de 8.200&nbsp;€, 2.500&nbsp;€ por asignar y categorías de comida con su progreso
+    analysis_aria: Pantalla de análisis de Budgetelo con ingresos y gastos totales, un gráfico circular del desglose de gastos y las categorías principales
+    budget_name: Presupuesto familiar
+    month: Septiembre 2026
+    month_title_html: Septiembre <span>2026</span>
+    total_balance: Saldo total
+    balance: 8.200,00&nbsp;€
+    balance_html: 8.200<small>,00&nbsp;€</small>
+    to_assign: Por asignar
+    assign: 2.500,00&nbsp;€
+    assign_html: 2.500<small>,00&nbsp;€</small>
+    categories: Categorías
+    groups: Grupos
+    available: Disponible
+    col_target: Objetivo
+    col_allocated_spent: Asignado / Gastado
+    food: Comida
+    housing: Vivienda
+    groceries: Comestibles
+    groceries_available: 1.700,00&nbsp;€
+    groceries_target: 1.500,00&nbsp;€
+    groceries_allocated_spent: 1.500,00&nbsp;€ / 800,00&nbsp;€
+    groceries_sub: Comida · objetivo 800&nbsp;€
+    dining_out: Comer fuera
+    dining_available: 100,00&nbsp;€
+    dining_target: 300,00&nbsp;€
+    dining_allocated_spent: 250,00&nbsp;€ / 150,00&nbsp;€
+    rent: Alquiler/Hipoteca
+    rent_available: 1.000,00&nbsp;€
+    rent_target: 2.000,00&nbsp;€ antes del día 10
+    rent_allocated_spent: 3.000,00&nbsp;€ / 2.000,00&nbsp;€
+    rent_sub: Vivienda · vence el día 10
+    maintenance: Mantenimiento
+    maintenance_sub_html: 240&nbsp;€ de 200&nbsp;€ · <em>por encima del plan</em>
+    maintenance_over: −40,00&nbsp;€
+    car_insurance: Seguro de coche
+    cinema: Cine
+    state_available: Disponible · 1.700,00&nbsp;€
+    state_short: Falta para el objetivo
+    state_overspent: Excedido · −40,00&nbsp;€
+    expense: Gasto
+    income: Ingreso
+    transfer: Transferir
+    add_amount_html: <span class="sign">−</span><b>85</b><small>,00&nbsp;€</small>
+    add_left: Quedarán 15,00&nbsp;€ en esta categoría
+    field_category: Categoría
+    field_account: Cuenta
+    field_payee: Beneficiario
+    field_date: Fecha
+    cash: Efectivo
+    payee_name: Trattoria Roma
+    date_today: Hoy, 29 sept.
+    breakdown: Desglose de gastos
+    payees: Beneficiarios
+    total: Total
+    expenses_short: 3.600&nbsp;€
+    pct_rent: 56&nbsp;%
+    pct_groceries: 22&nbsp;%
+    pct_car_insurance: 14&nbsp;%
+    pct_dining_out: 4&nbsp;%
+    pct_cinema: 3&nbsp;%
+    pct_maintenance: 1&nbsp;%
+    total_income: Ingresos totales
+    income_amount: 6.500,00&nbsp;€
+    income_change: sin cambios vs. mes ant.
+    total_expenses: Gastos totales
+    expenses_amount: 3.600,00&nbsp;€
+    expenses_change: −12&nbsp;% vs. agosto
+    top_categories: Categorías principales
+    top_rent_sub: Vivienda · 55,6&nbsp;%
+    top_rent_amount: 2.000,00&nbsp;€
+    top_groceries_sub: Comida · 22,2&nbsp;%
+    top_groceries_amount: 800,00&nbsp;€
+    top_insurance_sub: Seguros · 13,9&nbsp;%
+    top_insurance_amount: 500,00&nbsp;€
+    tab_home: Inicio
+    tab_analysis: Análisis
+    tab_history: Historial
+    tab_more: Más
+
+faq:
+  eyebrow: Centro de ayuda
+  title: Preguntas frecuentes
+  lead: Encuentra respuestas a las preguntas más habituales sobre Budgetelo.
+  contact:
+    title: ¿Aún tienes dudas?
+    text: Si no has encontrado la respuesta que buscabas, ¡estamos aquí para ayudarte!
+    support: Contactar con soporte
+    download: Descargar la app
+  sections:
+  - title: Primeros pasos
+    items:
+    - q: ¿Cómo descargo Budgetelo?
+      a: |-
+        <p>Budgetelo está disponible en Google Play Store y en Apple App Store. Solo tienes que buscar «Budgetelo» en la tienda de aplicaciones de tu dispositivo.</p>
+    - q: ¿Budgetelo es gratis?
+      a: |-
+        <p>Sí - Budgetelo es gratis y sin anuncios. El plan gratuito cubre el presupuesto del día a día: un presupuesto con hasta dos cuentas abiertas y 50 categorías, transacciones y transacciones recurrentes, metas, cuentas en moneda extranjera, sincronización en la nube, el widget de pantalla de inicio, el bloqueo de la app, la exportación a CSV, hasta tres recordatorios y los informes del mes actual.</p>
+        <p>Budgetelo Premium es una suscripción opcional para quien quiere más: elimina esos límites y añade el historial completo de análisis, el Año en cifras completo, todas las reglas de asignación automática, el planificador de pago de deudas, la copia en la nube y su restauración, el nuevo comienzo y todos los temas de color. Se paga mensual o anualmente, el precio aparece en la app antes de comprar y puedes cancelar cuando quieras.</p>
+    - q: ¿Tengo que crear una cuenta?
+      a: |-
+        <p>No. Puedes tocar «Probar sin cuenta» y empezar con tu presupuesto al momento - tus datos se quedan solo en tu móvil y la app funciona totalmente sin conexión. Ten en cuenta que sin cuenta no hay copia de seguridad ni sincronización, así que si borras la app, borras tus datos.</p>
+        <p>Cuando quieras, crea una cuenta desde la app (con correo electrónico, Google o Apple) y todo lo que hayas registrado hasta entonces se sincronizará con ella, para que puedas usar Budgetelo en varios dispositivos.</p>
+  - title: Budgetelo Premium
+    items:
+    - q: ¿Qué incluye Budgetelo Premium?
+      a: |-
+        <p>Premium elimina los límites del plan gratuito - presupuestos, cuentas, categorías y recordatorios ilimitados - y desbloquea: informes de análisis de todos los meses anteriores y los informes que abarcan varios meses, todas las tarjetas del Año en cifras, todas las reglas de asignación automática, el planificador de pago de deudas, la copia en la nube y la restauración de tus presupuestos, Hacer un nuevo comienzo y todas las paletas de colores, incluido el selector de color personalizado. Siempre puedes ver tus límites actuales y la comparación completa en la pantalla Premium, dentro de Más. Está disponible como suscripción mensual o anual - el plan anual sale bastante más barato al mes.</p>
+    - q: ¿Cómo cancelo mi suscripción?
+      a: |-
+        <p>Las suscripciones las gestiona la tienda donde compraste, así que se cancelan allí: <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">suscripciones de Apple</a> en iOS o <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">suscripciones de Google Play</a> en Android. Al cancelar se detiene la siguiente renovación - mantienes Premium hasta el final del periodo que ya has pagado. Ten en cuenta que desinstalar la app o eliminar tu cuenta de Budgetelo <strong>no</strong> cancela la suscripción.</p>
+    - q: ¿Qué pasa con mis datos si termina mi suscripción?
+      a: |-
+        <p>No desaparece nada. Todos tus presupuestos, cuentas, categorías, transacciones y ajustes se quedan exactamente como están - aunque tengas más de lo que permite el plan gratuito -, el tema de color que usas sigue funcionando y los recordatorios que ya tienes activados siguen avisándote. Lo que pierdes es la posibilidad de realizar <em>acciones</em> Premium: añadir más de lo que permite el plan gratuito, abrir informes de meses anteriores, las tarjetas detalladas del Año en cifras y el planificador de pago de deudas, hacer o restaurar una copia de un presupuesto y cambiar a otra paleta. Vuelve a suscribirte y todo estará disponible de nuevo al instante.</p>
+    - q: ¿Puedo usar Premium en otro dispositivo?
+      a: |-
+        <p>Sí. Tu suscripción está vinculada al ID de Apple o a la cuenta de Google con la que la compraste. Inicia sesión con la misma cuenta en el nuevo dispositivo, abre la pantalla de suscripción y toca <strong>Restaurar compras</strong>.</p>
+    - q: ¿Puedo pedir un reembolso?
+      a: |-
+        <p>El pago lo procesan Apple y Google, así que los reembolsos se gestionan con ellos y no con nosotros. Solicítalo en <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> en iOS o a través del <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">soporte de Google Play</a> en Android. Si algo no funciona como debería, escríbenos primero a <a href="mailto:support@budgetelo.com">support@budgetelo.com</a> - preferimos arreglarlo.</p>
+  - title: Seguridad y privacidad
+    items:
+    - q: ¿Están seguros mis datos financieros?
+      a: |-
+        <p>Sí. Tus datos se cifran en tránsito y en reposo - tanto en nuestra nube como en la base de datos local de la app en tu móvil - y puedes proteger la app con Face ID, Touch ID, huella dactilar o un código. Nunca vendemos tus datos ni los usamos para publicidad; solo los tratan los proveedores de servicios que necesitamos para que la app funcione, indicados en nuestra <a href="privacy">Política de privacidad</a>.</p>
+    - q: ¿Puedo conectar mi cuenta bancaria?
+      a: |-
+        <p>Por ahora, Budgetelo se centra en la entrada manual para que tengas el control total de tus datos. Así tu información financiera tiene la máxima privacidad y seguridad.</p>
+    - q: ¿Qué pasa con mis datos si borro la app?
+      a: |-
+        <p>Si tienes cuenta, no se pierde nada - tus datos están sincronizados en nuestra nube segura. Reinstala la app cuando quieras, vuelve a iniciar sesión y tus presupuestos, transacciones y metas estarán donde los dejaste.</p>
+        <p>Si usas Budgetelo sin cuenta, tus datos solo están en tu móvil, así que al borrar la app se pierden para siempre. Crea una cuenta antes si quieres conservarlos.</p>
+  - title: Funciones y uso
+    items:
+    - q: ¿Puedo tener varias metas de ahorro?
+      a: |-
+        <p>¡Sí! Cada categoría puede tener su propia meta - ahorrar una cantidad concreta antes de una fecha para unas vacaciones, un fondo de emergencia o un coche nuevo, o apartar un importe fijo cada mes o cada año. Cada categoría muestra cuánto te falta para alcanzar su meta.</p>
+    - q: ¿Qué análisis y gráficos ofrece Budgetelo?
+      a: |-
+        <p>¡Buena pregunta! Budgetelo te ofrece una visión detallada y visual de tus gastos e ingresos. Tendrás gráficos claros y fáciles de entender que desglosan tus gastos por categoría, muestran la evolución en el tiempo y te ayudan a ver a dónde va tu dinero cada mes. Así es muy fácil detectar patrones de gasto y tomar mejores decisiones financieras. ¡Es como llevar un analista financiero personal en el bolsillo!</p>
+    - q: ¿Puedo exportar mis datos financieros?
+      a: |-
+        <p>Sí. Puedes exportar todas las transacciones de un presupuesto como archivo CSV desde las opciones del presupuesto en Más → Presupuestos, y abrirlo en Excel, Numbers, Google Sheets o cualquier otra app. La exportación está incluida en el plan gratuito.</p>
+  - title: Soporte
+    items:
+    - q: ¿Cómo consigo ayuda si tengo problemas?
+      a: |-
+        <p>¡Estamos aquí para ayudarte! Si tienes algún problema o pregunta, escríbenos a support@budgetelo.com y nuestro equipo de soporte te responderá lo antes posible.</p>
+    - q: ¿Hay tutoriales para nuevos usuarios?
+      a: |-
+        <p>Sí - justo después de crear tu primer presupuesto, la tarjeta Primeros pasos de la pantalla de Inicio te guía por lo básico: añadir una cuenta y su saldo, asignar dinero a las categorías y registrar tu primer gasto. Además, la interfaz está pensada para ser intuitiva tengas la experiencia que tengas, y siempre puedes escribirnos si te atascas.</p>
+    - q: ¿Puedo sugerir nuevas funciones?
+      a: |-
+        <p>¡Nos encanta saber de ti! Envía tus ideas a feedback@budgetelo.com o usa la opción de comentarios de la app. Tus sugerencias ayudan a dar forma al futuro de Budgetelo.</p>
+
+not_found:
+  title: Página no encontrada
+  text: ¡Parece que esta página se ha escapado de nuestro presupuesto! La página que buscas no existe o se ha movido.
+  home: Volver al inicio
+  features: Ver funciones
+  suggestions_title: Qué puedes hacer
+  suggestions:
+    - Revisa si hay errores en la URL
+    - Visita nuestra <a href="%BASE%">página de inicio</a>
+    - Descubre nuestras <a href="%BASE%#features">funciones</a>
+    - Descarga la app <a href="%BASE%#download">aquí</a>

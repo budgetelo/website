@@ -666,7 +666,9 @@ h3 {
 .float-row {
   right: -48px;
   top: 47%;
-  width: 300px;
+  /* Anchored on the right, so longer translations grow it to the left. */
+  width: max-content;
+  min-width: 300px;
   padding: 14px 16px;
 }
 
