@@ -1,1 +1,16 @@
 include: [".well-known"]
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .github
+
+# Every page is English unless its front matter says otherwise. Pages of
+# another language live in /<code>/ and set `lang: <code>`. `ref` links the
+# translations of one page together (home, faq, privacy, terms, 404).
+defaults:
+  - scope:
+      path: ""
+    values:
+      lang: en

@@ -1,0 +1,27 @@
+
+    <header class="nav">
+      <div class="nav-bar">
+        <a href="{{ base }}" class="logo" aria-label="{{ t.nav.home_label }}">
+          <img src="/images/logo.svg" alt="" class="logo-img" />
+          <span>Budgetelo</span>
+        </a>
+        <nav class="nav-links" id="nav-links" aria-label="{{ t.nav.main_label }}">
+          <a href="{{ home }}#features">{{ t.nav.features }}</a>
+          <a href="{{ home }}#how-it-works">{{ t.nav.how_it_works }}</a>
+          <a href="{{ base }}faq"{% if page.ref == "faq" %} aria-current="page"{% endif %}>{{ t.nav.faq }}</a>
+          <a href="{{ home }}#contact">{{ t.nav.contact }}</a>
+          <a href="{{ home }}#download" class="only-mobile">{{ t.nav.download }}</a>
+        </nav>
+        <div class="nav-actions">
+          <button id="theme-toggle" class="icon-btn theme-toggle" type="button" aria-label="{{ t.nav.theme_toggle }}">
+            <svg class="i icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg class="i icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          </button>
+          <a href="{{ home }}#download" class="btn btn-primary btn-sm nav-cta">{{ t.nav.cta }}</a>
+          <button class="icon-btn mobile-menu-btn" type="button" aria-label="{{ t.nav.menu }}" aria-expanded="false" aria-controls="nav-links">
+            <svg class="i icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+            <svg class="i icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>

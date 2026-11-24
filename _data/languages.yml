@@ -1,0 +1,45 @@
+# The site's languages, in the order the language switcher lists them.
+# code: folder and `lang` front matter value (English lives at the root)
+# html: the <html lang> / hreflang value
+# name: the language's name in that language
+# play: the Google Play `hl` parameter
+- code: en
+  html: en
+  name: English
+  play: en
+- code: pl
+  html: pl
+  name: Polski
+  play: pl
+- code: de
+  html: de
+  name: Deutsch
+  play: de
+- code: es
+  html: es
+  name: Español
+  play: es
+- code: fr
+  html: fr
+  name: Français
+  play: fr
+- code: it
+  html: it
+  name: Italiano
+  play: it
+- code: pt
+  html: pt-BR
+  name: Português (Brasil)
+  play: pt-BR
+- code: ja
+  html: ja
+  name: 日本語
+  play: ja
+- code: ko
+  html: ko
+  name: 한국어
+  play: ko
+- code: zh
+  html: zh-Hans
+  name: 简体中文
+  play: zh-CN

@@ -1,0 +1,43 @@
+{%- include setup.html -%}
+{%- assign meta = t.meta[page.ref] -%}
+<!DOCTYPE html>
+<html lang="{{ language.html }}">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ meta.title }}</title>
+    {%- if meta.description %}
+    <meta
+      name="description"
+      content="{{ meta.description }}"
+    />
+    {%- endif %}
+    <script>
+      (function () {
+        var d = document.documentElement, t = null;
+        try { t = localStorage.getItem("theme"); } catch (e) {}
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        d.setAttribute("data-theme", t);
+        d.classList.add("js");
+      })();
+    </script>
+    <link rel="stylesheet" href="/css/themes.css" />
+    <link rel="stylesheet" href="/css/styles.css" />
+    <link rel="icon" href="/images/logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Geist:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    {%- include nav.html %}
+{{ content }}
+    {%- include footer.html %}
+
+    <script src="/js/main.js"></script>
+  </body>
+</html>

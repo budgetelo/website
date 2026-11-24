@@ -1,0 +1,12 @@
+---
+layout: base
+---
+{%- include setup.html %}
+    <main class="page container">
+      <article class="legal-content">
+      <h1>{{ t.meta[page.ref].heading }}</h1>
+      <p class="last-updated">{{ t.legal.last_modified }}: {{ page.modified }}</p>
+      <p class="last-updated">{{ t.legal.effective }}: {{ page.effective }}</p>
+{{ content }}
+      </article>
+    </main>

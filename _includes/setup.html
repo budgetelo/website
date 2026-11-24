@@ -1,0 +1,22 @@
+{%- comment -%}
+  Shared variables for every layout (an include shares the caller's scope):
+  t        — this page's strings, _data/i18n/<lang>.yml
+  language — this page's entry in _data/languages.yml
+  base     — the root of this language: "/" or "/pl/"
+  home     — prefix for links to sections of the home page: "" on the home
+             page itself (so the smooth in-page scroll applies), else base
+{%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign language = site.data.languages | where: "code", page.lang | first -%}
+{%- if page.lang == "en" -%}
+  {%- assign base = "/" -%}
+{%- else -%}
+  {%- capture base -%}/{{ page.lang }}/{%- endcapture -%}
+{%- endif -%}
+{%- if page.ref == "home" -%}
+  {%- assign home = "" -%}
+{%- else -%}
+  {%- assign home = base -%}
+{%- endif -%}
+{%- capture apple_url -%}https://apps.apple.com/app/budgetelo/id6752422354{%- endcapture -%}
+{%- capture play_url -%}https://play.google.com/store/apps/details?id=com.budgetelo.app&amp;hl={{ language.play }}{%- endcapture -%}

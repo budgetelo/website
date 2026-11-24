@@ -1,0 +1,543 @@
+---
+layout: base
+---
+{%- include setup.html -%}
+{%- assign h = t.home -%}
+{%- assign m = t.home.mock -%}
+{%- capture tabs_icons_home -%}<svg class="i" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>{%- endcapture -%}
+{%- capture tabs_icons_analysis -%}<svg class="i" viewBox="0 0 24 24"><path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z"/><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/></svg>{%- endcapture -%}
+{%- capture tabs_icons_history -%}<svg class="i" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>{%- endcapture -%}
+{%- capture tabs_icons_more -%}<svg class="i" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="2"/><rect width="7" height="7" x="14" y="3" rx="2"/><rect width="7" height="7" x="14" y="14" rx="2"/><rect width="7" height="7" x="3" y="14" rx="2"/></svg>{%- endcapture -%}
+{%- capture status_bar -%}
+                <div class="m-status">
+                  <span>9:41</span>
+                  <span class="m-status-icons">
+                    <svg class="i" viewBox="0 0 24 24" style="width:17px;height:17px;stroke-width:2.4"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.859a10 10 0 0 1 14 0"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/></svg>
+                    <span class="m-battery"></span>
+                  </span>
+                </div>
+{%- endcapture -%}
+{%- capture breakdown -%}
+                  <div class="m-breakdown">
+                    <div class="m-between">
+                      <h4>{{ m.breakdown }}</h4>
+                      <span class="m-link">{{ m.payees }}<svg class="i" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></span>
+                    </div>
+                    <div class="donut-wrap">
+                      <div class="donut">
+                        <svg viewBox="0 0 128 128">
+                          <g transform="rotate(-90 64 64)">
+                            <circle cx="64" cy="64" r="52" style="stroke: var(--chart-1); stroke-dasharray: 178.52 326.73; stroke-dashoffset: 0"/>
+                            <circle cx="64" cy="64" r="52" style="stroke: var(--chart-2); stroke-dasharray: 69.6 326.73; stroke-dashoffset: -181.52"/>
+                            <circle cx="64" cy="64" r="52" style="stroke: var(--chart-3); stroke-dasharray: 42.38 326.73; stroke-dashoffset: -254.12"/>
+                            <circle cx="64" cy="64" r="52" style="stroke: var(--chart-4); stroke-dasharray: 10.61 326.73; stroke-dashoffset: -299.5"/>
+                            <circle cx="64" cy="64" r="52" style="stroke: var(--chart-5); stroke-dasharray: 6.08 326.73; stroke-dashoffset: -313.11"/>
+                            <circle cx="64" cy="64" r="52" style="stroke: var(--chart-6); stroke-dasharray: 1.54 326.73; stroke-dashoffset: -322.19"/>
+                          </g>
+                        </svg>
+                        <div class="donut-center"><small>{{ m.total }}</small><strong>{{ m.expenses_short }}</strong></div>
+                      </div>
+                      <ul class="legend">
+                        <li style="--c: var(--chart-1)"><span>{{ m.rent }}</span><b>{{ m.pct_rent }}</b></li>
+                        <li style="--c: var(--chart-2)"><span>{{ m.groceries }}</span><b>{{ m.pct_groceries }}</b></li>
+                        <li style="--c: var(--chart-3)"><span>{{ m.car_insurance }}</span><b>{{ m.pct_car_insurance }}</b></li>
+                        <li style="--c: var(--chart-4)"><span>{{ m.dining_out }}</span><b>{{ m.pct_dining_out }}</b></li>
+                        <li style="--c: var(--chart-5)"><span>{{ m.cinema }}</span><b>{{ m.pct_cinema }}</b></li>
+                        <li style="--c: var(--chart-6)"><span>{{ m.maintenance }}</span><b>{{ m.pct_maintenance }}</b></li>
+                      </ul>
+                    </div>
+                  </div>
+{%- endcapture -%}
+{%- capture icon_check -%}<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>{%- endcapture -%}
+{%- capture icon_groceries -%}<svg class="i" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>{%- endcapture -%}
+{%- capture icon_rent -%}<svg class="i" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg>{%- endcapture -%}
+{%- capture icon_dining -%}<svg class="i" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>{%- endcapture -%}
+{%- capture icon_maintenance -%}<svg class="i" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>{%- endcapture -%}
+{%- capture icon_zap -%}<svg class="i" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>{%- endcapture -%}
+{%- capture icon_info -%}<svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>{%- endcapture -%}
+{%- capture icon_chevron_down -%}<svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>{%- endcapture -%}
+{%- capture icon_fab -%}<span class="m-fab"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span>{%- endcapture %}
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <span class="eyebrow-pill"><span class="dot"></span>{{ h.hero.eyebrow }}</span>
+            <h1>{{ h.hero.title }}<br /><span class="muted">{{ h.hero.title_muted }}</span></h1>
+            <p class="lead">
+              {{ h.hero.lead }}
+            </p>
+            <div class="cta-buttons">
+{% include store-buttons.html apple_class="btn btn-primary btn-store" play_class="btn btn-ghost btn-store" %}
+            </div>
+            <ul class="hero-meta">
+              {%- for item in h.hero.meta %}
+              <li>{{ icon_check }}{{ item }}</li>
+              {%- endfor %}
+            </ul>
+          </div>
+
+          <div class="hero-visual reveal delay-200">
+            <div class="phone" role="img" aria-label="{{ m.home_aria }}">
+              <div class="phone-screen" aria-hidden="true">
+{{ status_bar }}
+                <div class="m-body">
+                  <div class="m-between">
+                    <span class="m-budget">
+                      <span class="m-tile" data-tone="mint"><svg class="i" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></span>
+                      {{ m.budget_name }}
+                      {{ icon_chevron_down }}
+                    </span>
+                    <span class="m-btn"><svg class="i" viewBox="0 0 24 24"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></svg></span>
+                  </div>
+
+                  <div class="m-between">
+                    <span class="m-title sm">{{ m.month_title_html }}</span>
+                    <span class="m-arrows">
+                      <span class="m-btn outline"><svg class="i" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></span>
+                      <span class="m-btn outline"><svg class="i" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></span>
+                    </span>
+                  </div>
+
+                  <div class="m-card m-balance">
+                    <div>
+                      <span class="m-label">{{ m.total_balance }}</span>
+                      <span class="m-amount">{{ m.balance_html }}</span>
+                    </div>
+                    <span class="m-btn chip">{{ icon_chevron_down }}</span>
+                  </div>
+
+                  <div class="m-assign">
+                    <div>
+                      <span class="m-label">{{ m.to_assign }}</span>
+                      <span class="m-amount">{{ m.assign_html }}</span>
+                    </div>
+                    <span class="m-btn">{{ icon_zap }}</span>
+                    <span class="m-btn soft">{{ icon_info }}</span>
+                  </div>
+
+                  <div class="m-between" style="margin-top: 2px">
+                    <span class="m-h2">{{ m.categories }}</span>
+                    <span class="m-icon-plain"><svg class="i" viewBox="0 0 24 24"><path d="M21 4h-7"/><path d="M10 4H3"/><path d="M21 12h-9"/><path d="M8 12H3"/><path d="M21 20h-5"/><path d="M12 20H3"/><path d="M14 2v4"/><path d="M8 10v4"/><path d="M16 18v4"/></svg></span>
+                  </div>
+
+                  <div class="m-card m-group" style="margin-top: -10px">
+                    <div class="m-group-head">
+                      {{ icon_chevron_down }}
+                      <span>{{ m.food }}</span>
+                      <small>{{ m.available }}</small>
+                    </div>
+                    <div class="m-cols"><span>{{ m.col_target }}</span><span>{{ m.col_allocated_spent }}</span></div>
+                    <div class="m-cat">
+                      <div class="m-cat-top">
+                        <span class="m-tile" data-tone="green">{{ icon_groceries }}</span>
+                        <span>{{ m.groceries }}</span>
+                        <span class="pill pill--ok">{{ m.groceries_available }}</span>
+                      </div>
+                      <span class="bar"><span style="width: 100%"></span><span class="soft" style="width: 53%"></span></span>
+                      <span class="m-cat-foot"><span>{{ m.groceries_target }}</span><span>{{ m.groceries_allocated_spent }}</span></span>
+                    </div>
+                    <div class="m-cat">
+                      <div class="m-cat-top">
+                        <span class="m-tile" data-tone="orange">{{ icon_dining }}</span>
+                        <span>{{ m.dining_out }}</span>
+                        <span class="pill pill--warn">{{ m.dining_available }}</span>
+                      </div>
+                      <span class="bar orange"><span style="width: 83%"></span><span class="soft" style="width: 50%"></span></span>
+                      <span class="m-cat-foot"><span>{{ m.dining_target }}</span><span>{{ m.dining_allocated_spent }}</span></span>
+                    </div>
+                  </div>
+
+                  <div class="m-card m-group">
+                    <div class="m-group-head">
+                      {{ icon_chevron_down }}
+                      <span>{{ m.housing }}</span>
+                      <small>{{ m.available }}</small>
+                    </div>
+                    <div class="m-cols"><span>{{ m.col_target }}</span><span>{{ m.col_allocated_spent }}</span></div>
+                    <div class="m-cat">
+                      <div class="m-cat-top">
+                        <span class="m-tile" data-tone="indigo">{{ icon_rent }}</span>
+                        <span>{{ m.rent }}</span>
+                        <span class="pill pill--ok">{{ m.rent_available }}</span>
+                      </div>
+                      <span class="bar"><span style="width: 100%"></span><span class="soft" style="width: 67%"></span></span>
+                      <span class="m-cat-foot"><span>{{ m.rent_target }}</span><span>{{ m.rent_allocated_spent }}</span></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="m-fade"></div>
+                <div class="m-tabbar">
+                  <div class="m-tabs">
+                    <span class="active">{{ tabs_icons_home }}{{ m.tab_home }}</span>
+                    <span>{{ tabs_icons_analysis }}{{ m.tab_analysis }}</span>
+                    <span>{{ tabs_icons_history }}{{ m.tab_history }}</span>
+                    <span>{{ tabs_icons_more }}{{ m.tab_more }}</span>
+                  </div>
+                  {{ icon_fab }}
+                </div>
+              </div>
+            </div>
+
+            <div class="float-card float-widget" aria-hidden="true">
+              <div class="fw-month">{{ m.month }}</div>
+              <div class="fw-amount">{{ m.balance }}</div>
+              <div class="fw-label">{{ m.total_balance }}</div>
+              <div class="fw-assign">{{ m.to_assign }}<strong>{{ m.assign }}</strong></div>
+            </div>
+
+            <div class="float-card float-row" aria-hidden="true">
+              <div class="cat-row">
+                <span class="tile tile-sm" data-tone="violet">{{ icon_maintenance }}</span>
+                <span><span class="cat-name">{{ m.maintenance }}</span><span class="cat-sub">{{ m.maintenance_sub_html }}</span></span>
+                <span class="pill pill--over">{{ m.maintenance_over }}</span>
+                <span class="bar red"><span style="width: 100%"></span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section id="features" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">{{ h.features.eyebrow }}</span>
+            <h2>{{ h.features.title }}</h2>
+            <p>
+              {{ h.features.lead }}
+            </p>
+          </div>
+
+          <div class="bento">
+            <article class="card feature span-4 reveal">
+              <div class="feature-visual" aria-hidden="true">
+                <div class="fv-assign">
+                  <div class="m-assign">
+                    <div>
+                      <span class="m-label">{{ m.to_assign }}</span>
+                      <span class="m-amount">{{ m.assign_html }}</span>
+                    </div>
+                    <span class="m-btn">{{ icon_zap }}</span>
+                    <span class="m-btn soft">{{ icon_info }}</span>
+                  </div>
+                  <div class="fv-list">
+                    <div class="cat-row">
+                      <span class="tile tile-sm" data-tone="green">{{ icon_groceries }}</span>
+                      <span><span class="cat-name">{{ m.groceries }}</span><span class="cat-sub">{{ m.groceries_sub }}</span></span>
+                      <span class="pill pill--ok">{{ m.groceries_available }}</span>
+                      <span class="bar"><span style="width: 100%"></span><span class="soft" style="width: 53%"></span></span>
+                    </div>
+                    <div class="cat-row">
+                      <span class="tile tile-sm" data-tone="indigo">{{ icon_rent }}</span>
+                      <span><span class="cat-name">{{ m.rent }}</span><span class="cat-sub">{{ m.rent_sub }}</span></span>
+                      <span class="pill pill--ok">{{ m.rent_available }}</span>
+                      <span class="bar"><span style="width: 100%"></span><span class="soft" style="width: 67%"></span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="feature-text">
+                <h3>{{ h.features.assign_title }}</h3>
+                <p>
+                  {{ h.features.assign_text }}
+                </p>
+              </div>
+            </article>
+
+            <article class="card feature span-2 reveal delay-100">
+              <div class="feature-visual" aria-hidden="true">
+                <div class="fv-states">
+                  <span class="pill pill--ok">{{ m.state_available }}</span>
+                  <span class="pill pill--warn">{{ m.state_short }}</span>
+                  <span class="pill pill--over">{{ m.state_overspent }}</span>
+                  <div class="card">
+                    <div class="cat-row">
+                      <span class="tile tile-sm" data-tone="violet">{{ icon_maintenance }}</span>
+                      <span><span class="cat-name">{{ m.maintenance }}</span><span class="cat-sub">{{ m.maintenance_sub_html }}</span></span>
+                      <span></span>
+                      <span class="bar red"><span style="width: 100%"></span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="feature-text">
+                <h3>{{ h.features.status_title }}</h3>
+                <p>
+                  {{ h.features.status_text }}
+                </p>
+              </div>
+            </article>
+
+            <article class="card feature span-3 reveal">
+              <div class="feature-visual" aria-hidden="true">
+                <div class="fv-add">
+                  <div class="segmented">
+                    <span class="active">{{ m.expense }}</span><span>{{ m.income }}</span><span>{{ m.transfer }}</span>
+                  </div>
+                  <div class="fv-amount">{{ m.add_amount_html }}</div>
+                  <span class="pill pill--warn">{{ m.add_left }}</span>
+                  <div class="fv-fields">
+                    <div class="fv-field">
+                      <span class="tile" data-tone="orange"><svg class="i" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></span>
+                      <span><small>{{ m.field_category }}</small><b>{{ m.dining_out }}</b></span>
+                    </div>
+                    <div class="fv-field">
+                      <span class="tile" data-tone="orange"><svg class="i" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg></span>
+                      <span><small>{{ m.field_account }}</small><b>{{ m.cash }}</b></span>
+                    </div>
+                    <div class="fv-field">
+                      <span class="tile"><svg class="i" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></span>
+                      <span><small>{{ m.field_payee }}</small><b>{{ m.payee_name }}</b></span>
+                    </div>
+                    <div class="fv-field">
+                      <span class="tile"><svg class="i" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg></span>
+                      <span><small>{{ m.field_date }}</small><b>{{ m.date_today }}</b></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="feature-text">
+                <h3>{{ h.features.add_title }}</h3>
+                <p>
+                  {{ h.features.add_text }}
+                </p>
+              </div>
+            </article>
+
+            <article class="card feature span-3 reveal delay-100">
+              <div class="feature-visual" aria-hidden="true">
+                <div class="fv-analysis">
+{{ breakdown }}
+                </div>
+              </div>
+              <div class="feature-text">
+                <h3>{{ h.features.charts_title }}</h3>
+                <p>
+                  {{ h.features.charts_text }}
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="mini-grid">
+            <article class="card mini reveal">
+              <span class="tile" data-tone="sand"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></span>
+              <h3>{{ h.features.recurring_title }}</h3>
+              <p>{{ h.features.recurring_text }}</p>
+            </article>
+            <article class="card mini reveal delay-100">
+              <span class="tile" data-tone="green"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="2"/><rect width="7" height="7" x="14" y="3" rx="2"/><rect width="7" height="7" x="14" y="14" rx="2"/><rect width="7" height="7" x="3" y="14" rx="2"/></svg></span>
+              <h3>{{ h.features.widget_title }}</h3>
+              <p>{{ h.features.widget_text }}</p>
+            </article>
+            <article class="card mini reveal delay-200">
+              <span class="tile" data-tone="violet"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+              <h3>{{ h.features.lock_title }}</h3>
+              <p>{{ h.features.lock_text }}</p>
+            </article>
+            <article class="card mini reveal delay-300">
+              <span class="tile" data-tone="blue"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span>
+              <h3>{{ h.features.sync_title }}</h3>
+              <p>{{ h.features.sync_text }}</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Analysis showcase -->
+      <section id="analysis" class="section" style="padding-top: 0">
+        <div class="container showcase-grid">
+          <div class="reveal">
+            <span class="eyebrow">{{ h.analysis.eyebrow }}</span>
+            <h2 class="section-title">{{ h.analysis.title }}</h2>
+            <p class="lead">
+              {{ h.analysis.lead }}
+            </p>
+            <ul class="check-list">
+              {%- for item in h.analysis.list %}
+              <li><span class="tick">{{ icon_check }}</span>{{ item }}</li>
+              {%- endfor %}
+            </ul>
+            <p class="note">
+              {{ h.analysis.note }}
+            </p>
+          </div>
+
+          <div class="showcase-visual reveal delay-200">
+            <div class="phone" role="img" aria-label="{{ m.analysis_aria }}">
+              <div class="phone-screen" aria-hidden="true">
+{{ status_bar }}
+                <div class="m-body tight">
+                  <div class="m-between">
+                    <span class="m-title">{{ m.tab_analysis }}</span>
+                    <span class="m-period">{{ m.month }}{{ icon_chevron_down }}</span>
+                  </div>
+
+                  <div class="segmented"><span>{{ m.groups }}</span><span class="active">{{ m.categories }}</span></div>
+
+                  <div class="m-stats">
+                    <div class="m-stat">
+                      <span class="m-label">{{ m.total_income }}</span>
+                      <span class="m-amount">{{ m.income_amount }}</span>
+                      <span class="pill">{{ m.income_change }}</span>
+                    </div>
+                    <div class="m-stat">
+                      <span class="m-label">{{ m.total_expenses }}</span>
+                      <span class="m-amount">{{ m.expenses_amount }}</span>
+                      <span class="pill pill--ok">{{ m.expenses_change }}</span>
+                    </div>
+                  </div>
+
+{{ breakdown }}
+
+                  <span class="m-h2" style="margin-top: 6px">{{ m.top_categories }}</span>
+
+                  <div class="m-top">
+                    <div class="m-top-row">
+                      <div>
+                        <span class="m-tile lg" data-tone="indigo">{{ icon_rent }}</span>
+                        <span class="m-top-name"><span>{{ m.rent }}</span><small>{{ m.top_rent_sub }}</small></span>
+                        <b>{{ m.top_rent_amount }}</b>
+                      </div>
+                      <span class="bar indigo"><span style="width: 55.6%"></span></span>
+                    </div>
+                    <div class="m-top-row">
+                      <div>
+                        <span class="m-tile lg" data-tone="green">{{ icon_groceries }}</span>
+                        <span class="m-top-name"><span>{{ m.groceries }}</span><small>{{ m.top_groceries_sub }}</small></span>
+                        <b>{{ m.top_groceries_amount }}</b>
+                      </div>
+                      <span class="bar"><span style="width: 22.2%"></span></span>
+                    </div>
+                    <div class="m-top-row">
+                      <div>
+                        <span class="m-tile lg" data-tone="blue"><svg class="i" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span>
+                        <span class="m-top-name"><span>{{ m.car_insurance }}</span><small>{{ m.top_insurance_sub }}</small></span>
+                        <b>{{ m.top_insurance_amount }}</b>
+                      </div>
+                      <span class="bar blue"><span style="width: 13.9%"></span></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="m-fade"></div>
+                <div class="m-tabbar">
+                  <div class="m-tabs">
+                    <span>{{ tabs_icons_home }}{{ m.tab_home }}</span>
+                    <span class="active">{{ tabs_icons_analysis }}{{ m.tab_analysis }}</span>
+                    <span>{{ tabs_icons_history }}{{ m.tab_history }}</span>
+                    <span>{{ tabs_icons_more }}{{ m.tab_more }}</span>
+                  </div>
+                  {{ icon_fab }}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section id="how-it-works" class="section" style="padding-top: 0">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">{{ h.how.eyebrow }}</span>
+            <h2>{{ h.how.title }}</h2>
+          </div>
+          <div class="steps-grid">
+            {%- for step in h.how.steps %}
+            <article class="card step-card reveal{% if forloop.index0 > 0 %} delay-{{ forloop.index0 | times: 100 }}{% endif %}">
+              <div class="step-number">{{ forloop.index }}</div>
+              <h3>{{ step.title }}</h3>
+              <p>{{ step.text }}</p>
+            </article>
+            {%- endfor %}
+          </div>
+        </div>
+      </section>
+
+      <!-- Security -->
+      <section class="section" style="padding-top: 0">
+        <div class="container">
+          <div class="security-card reveal">
+            <div>
+              <span class="eyebrow">{{ h.security.eyebrow }}</span>
+              <h2>{{ h.security.title }}</h2>
+              <p>
+                {{ h.security.lead }}
+              </p>
+            </div>
+            <ul class="security-list">
+              <li>
+                <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+                <span>{{ h.security.encryption_title }}<small>{{ h.security.encryption_text }}</small></span>
+              </li>
+              <li>
+                <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
+                <span>{{ h.security.selling_title }}<small>{{ h.security.selling_text }}</small></span>
+              </li>
+              <li>
+                <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></span>
+                <span>{{ h.security.backup_title }}<small>{{ h.security.backup_text }}</small></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ teaser -->
+      <section class="section" style="padding-top: 0">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">{{ t.nav.faq }}</span>
+            <h2>{{ h.faq.title }}</h2>
+          </div>
+          <div class="faq-grid">
+            {%- for item in h.faq.items %}
+            <article class="card faq-card reveal{% if forloop.index0 > 0 %} delay-{{ forloop.index0 | times: 100 }}{% endif %}">
+              <h3>{{ item.q }}</h3>
+              <p>{{ item.a }}</p>
+            </article>
+            {%- endfor %}
+          </div>
+          <div class="faq-cta reveal">
+            <a href="{{ base }}faq" class="btn btn-ghost">
+              {{ h.faq.cta }}
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Download -->
+      <section id="download" class="section" style="padding-top: 0">
+        <div class="container">
+          <div class="download-card reveal">
+            <div>
+              <h2>{{ h.download.title }}</h2>
+              <p>{{ h.download.text }}</p>
+            </div>
+            <div class="download-buttons">
+{% include store-buttons.html apple_class="btn btn-store btn-onaccent" play_class="btn btn-store btn-onaccent-soft" %}
+            </div>
+            <span class="download-zap" aria-hidden="true">{{ icon_zap }}</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section" style="padding-top: 0">
+        <div class="container">
+          <div class="card contact-card reveal">
+            <span class="tile tile-lg" data-tone="mint"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+            <div>
+              <h3>{{ h.contact.title }}</h3>
+              <p>{{ h.contact.text }}</p>
+            </div>
+            <a href="mailto:support@budgetelo.com" class="btn btn-ghost">support@budgetelo.com</a>
+          </div>
+        </div>
+      </section>
+    </main>

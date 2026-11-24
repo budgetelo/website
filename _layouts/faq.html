@@ -1,0 +1,52 @@
+---
+layout: base
+---
+{%- include setup.html -%}
+{%- assign f = t.faq -%}
+{%- assign tones = "green,sand,violet,indigo,blue" | split: "," -%}
+{%- assign n = 0 %}
+    <header class="page-hero">
+      <div class="container">
+        <span class="eyebrow-pill reveal"><span class="dot"></span>{{ f.eyebrow }}</span>
+        <h1 class="reveal delay-100">{{ f.title }}</h1>
+        <p class="reveal delay-200">{{ f.lead }}</p>
+      </div>
+    </header>
+
+    <main class="faq-content container">
+      <div class="faq-sections">
+        {%- for section in f.sections %}
+        <section class="faq-category reveal">
+          <h2><span class="tile" data-tone="{{ tones[forloop.index0] }}">{% include faq-icon.html index=forloop.index0 %}</span>{{ section.title }}</h2>
+          {%- for item in section.items %}
+          {%- assign n = n | plus: 1 %}
+
+          <div class="faq-item">
+            <h3 class="faq-question"><button type="button" aria-expanded="false" aria-controls="faq-a{{ n }}" id="faq-q{{ n }}"><span>{{ item.q }}</span><span class="chev"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button></h3>
+            <div class="faq-answer" id="faq-a{{ n }}" role="region" aria-labelledby="faq-q{{ n }}"><div>
+              {{ item.a }}
+            </div></div>
+          </div>
+          {%- endfor %}
+        </section>
+        {%- endfor %}
+      </div>
+
+      <div class="card faq-contact reveal">
+        <span class="tile tile-lg" data-tone="mint"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+        <h2>{{ f.contact.title }}</h2>
+        <p>
+          {{ f.contact.text }}
+        </p>
+        <div class="contact-options">
+          <a href="mailto:support@budgetelo.com" class="btn btn-primary">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            {{ f.contact.support }}
+          </a>
+          <a href="{{ base }}#download" class="btn btn-ghost">
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+            {{ f.contact.download }}
+          </a>
+        </div>
+      </div>
+    </main>

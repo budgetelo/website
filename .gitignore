@@ -1,2 +1,10 @@
 .github/copilot-instructions.md
 .DS_Store
+
+# Jekyll (local preview)
+_site/
+.jekyll-cache/
+.sass-cache/
+vendor/
+.bundle/
+Gemfile.lock
