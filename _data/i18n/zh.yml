@@ -1,0 +1,308 @@
+# Simplified Chinese strings — mirrors en.yml key for key. Addresses the reader
+# as 你; Premium is 高级版, as in the app. Mockup amounts in CNY (same figures).
+
+meta:
+  home:
+    title: Budgetelo - 你的个人理财助手
+    description: Budgetelo 是一款适用于 iOS 和 Android 的直观个人预算应用。把收入分配到各个类别，随时记录支出，清楚知道还剩多少钱。
+  faq:
+    title: 常见问题 - Budgetelo
+    description: 关于 Budgetelo 的常见问题解答 - 免费版与高级版、账户、数据安全以及应用功能。
+  privacy:
+    title: 隐私政策 - Budgetelo
+    heading: 隐私政策
+  terms:
+    title: 服务条款 - Budgetelo
+    heading: 服务条款
+  "404":
+    title: 页面未找到 - Budgetelo
+
+nav:
+  home_label: Budgetelo 首页
+  main_label: 主导航
+  features: 功能
+  how_it_works: 使用方法
+  faq: 常见问题
+  contact: 联系我们
+  download: 下载
+  cta: 获取应用
+  theme_toggle: 切换深色模式
+  theme_to_light: 切换到浅色模式
+  theme_to_dark: 切换到深色模式
+  menu: 菜单
+  menu_close: 关闭菜单
+  language: 语言
+
+banner:
+  text: 本页面也提供简体中文版本。
+  action: 阅读中文版
+  close: 关闭
+
+footer:
+  tagline: 用一种从容、简单的方式规划你的钱 - 支持 iOS 和 Android。
+  product: 产品
+  company: 公司
+  legal: 法律信息
+  privacy: 隐私政策
+  terms: 服务条款
+
+store:
+  apple_small: 下载于
+  play_small: 立即获取
+
+legal:
+  last_modified: 最后修改
+  effective: 生效日期
+  translation_notice: 本译文仅供参考。如与<a href="%EN%">英文版本</a>不一致，以英文版本为准。
+
+home:
+  hero:
+    eyebrow: 适用于 iOS 和 Android 的信封预算法
+    title: 你的钱，
+    title_muted: 有计划。
+    lead: Budgetelo 是一款直观的个人预算应用。给每一笔收入分配类别，随时记录支出，始终清楚知道还剩多少。
+    meta:
+      - 核心功能免费
+      - 无广告
+      - 多设备同步
+
+  features:
+    eyebrow: 功能
+    title: 一切井井有条
+    lead: Budgetelo 基于一个简单的理念：你的每一分钱都有自己的用途。来看看应用如何帮你做到这一点。
+    assign_title: 让每一分钱都有用途
+    assign_text: 清楚看到本月还有多少待分配。你可以自己分配到各个类别，也可以用自动分配一键完成；计划有变时，还能在类别之间转移资金。
+    status_title: 随时掌握现状
+    status_text: 为每个类别设定目标。醒目的颜色告诉你哪些钱可用、哪些还差、哪里超支了。
+    add_title: 几秒钟记一笔
+    add_text: 大号数字键盘，快速选择类别、账户和收款人，并实时预览类别中还会剩下多少。
+    charts_title: 看清钱花到了哪里
+    charts_text: 收入与支出、类别、分组和收款人一目了然的图表，规律一眼就能看出来。
+    recurring_title: 定期交易
+    recurring_text: 房租、工资或订阅只需设置一次，之后按计划自动重复。
+    widget_title: 主屏幕小组件
+    widget_text: 无需打开应用，就能查看余额和待分配金额。
+    lock_title: 应用锁
+    lock_text: 即使别人拿起你的手机，你的预算依然保密。
+    sync_title: 云端同步
+    sync_text: 你的数据会自动备份，并可在你的所有设备上使用。
+
+  analysis:
+    eyebrow: 分析
+    title: 看清你的钱究竟去了哪里
+    lead: 一眼看清规律：你赚了多少、花了多少，以及哪些类别和收款人占比最大。
+    list:
+      - 每月的收入与支出
+      - 与上月对比
+      - 按类别、分组和收款人细分
+      - 整个预算的支出结构
+    note: 当月报告免费提供。完整历史记录包含在 Budgetelo 高级版中。
+
+  how:
+    eyebrow: 使用方法
+    title: 几分钟即可上手
+    steps:
+      - title: 下载并开始
+        text: 从应用商店下载后即可开始 - 可以创建账户同步多台设备，也可以不注册直接使用。
+      - title: 建立预算
+        text: 从模板开始，或创建自己的类别，并为每个类别设定目标。
+      - title: 记录并储蓄
+        text: 记录支出，跟踪进度，看着你的储蓄不断增长。
+
+  security:
+    eyebrow: 安全
+    title: 你的数据只属于你
+    lead: 你的财务数据是我们的首要任务。我们采用先进的加密技术，确保你的信息安全且私密。
+    encryption_title: AES-256 加密
+    encryption_text: 传输和存储过程中均已加密。
+    selling_title: 绝不出售数据
+    selling_text: 我们绝不出售你的数据，也不会将其用于广告。
+    backup_title: 安全的云端备份
+    backup_text: 重新安装、登录，一切都在原处。
+
+  faq:
+    title: 常见问题
+    cta: 查看全部问题
+    items:
+      - q: Budgetelo 免费吗？
+        a: 是的 - 日常预算功能免费且无广告。Budgetelo 高级版是可选订阅，可解除免费版的限制，并提供完整的分析历史、债务还款规划、云端备份和全部主题。
+      - q: 需要注册账户吗？
+        a: 不需要 - 你可以直接开始使用，数据会保存在你的手机上。你可以随时创建账户，用于备份数据和多设备同步。
+      - q: 可以关联我的银行账户吗？
+        a: 我们专注于手动记账，让你完全掌控自己的数据，并最大限度地保护隐私。
+
+  download:
+    title: 今天就开始
+    text: 下载 Budgetelo，掌控你的财务。
+
+  contact:
+    title: 有疑问或需要帮助？
+    text: 如果遇到任何问题或有其他疑问，欢迎随时联系我们 - 我们很乐意为你提供帮助。
+
+  mock:
+    home_aria: Budgetelo 首页，显示总余额 ¥8,200、待分配 ¥2,500，以及食品分组中各类别的进度
+    analysis_aria: Budgetelo 分析页面，显示总收入和总支出、支出明细环形图以及热门类别
+    budget_name: 家庭预算
+    month: 2026年9月
+    month_title_html: 9月 <span>2026</span>
+    total_balance: 总余额
+    balance: ¥8,200.00
+    balance_html: ¥8,200<small>.00</small>
+    to_assign: 待分配
+    assign: ¥2,500.00
+    assign_html: ¥2,500<small>.00</small>
+    categories: 类别
+    groups: 分组
+    available: 可用
+    col_target: 目标
+    col_allocated_spent: 已分配 / 已支出
+    food: 食品
+    housing: 住房
+    groceries: 食品杂货
+    groceries_available: ¥1,700.00
+    groceries_target: ¥1,500.00
+    groceries_allocated_spent: ¥1,500.00 / ¥800.00
+    groceries_sub: 食品 · 目标 ¥800
+    dining_out: 外出就餐
+    dining_available: ¥100.00
+    dining_target: ¥300.00
+    dining_allocated_spent: ¥250.00 / ¥150.00
+    rent: 租金/抵押贷款
+    rent_available: ¥1,000.00
+    rent_target: 10日前 ¥2,000.00
+    rent_allocated_spent: ¥3,000.00 / ¥2,000.00
+    rent_sub: 住房 · 每月10日到期
+    maintenance: 维护
+    maintenance_sub_html: ¥240 / ¥200 · <em>超出计划</em>
+    maintenance_over: −¥40.00
+    car_insurance: 汽车保险
+    cinema: 电影
+    state_available: 可用 · ¥1,700.00
+    state_short: 未达目标
+    state_overspent: 超支 · −¥40.00
+    expense: 支出
+    income: 收入
+    transfer: 转账
+    add_amount_html: <span class="sign">−</span><b>¥85</b><small>.00</small>
+    add_left: 此类别将剩余 ¥15.00
+    field_category: 类别
+    field_account: 账户
+    field_payee: 收款人
+    field_date: 日期
+    cash: 现金
+    payee_name: Trattoria Roma
+    date_today: 今天，9月29日
+    breakdown: 支出明细
+    payees: 收款人
+    total: 合计
+    expenses_short: ¥3,600
+    pct_rent: 56%
+    pct_groceries: 22%
+    pct_car_insurance: 14%
+    pct_dining_out: 4%
+    pct_cinema: 3%
+    pct_maintenance: 1%
+    total_income: 总收入
+    income_amount: ¥6,500.00
+    income_change: 环比无变化
+    total_expenses: 总支出
+    expenses_amount: ¥3,600.00
+    expenses_change: 较8月 −12%
+    top_categories: 热门类别
+    top_rent_sub: 住房 · 55.6%
+    top_rent_amount: ¥2,000.00
+    top_groceries_sub: 食品 · 22.2%
+    top_groceries_amount: ¥800.00
+    top_insurance_sub: 保险 · 13.9%
+    top_insurance_amount: ¥500.00
+    tab_home: 首页
+    tab_analysis: 分析
+    tab_history: 历史
+    tab_more: 更多
+
+faq:
+  eyebrow: 帮助中心
+  title: 常见问题
+  lead: 查找关于 Budgetelo 最常见问题的解答。
+  contact:
+    title: 还有其他问题？
+    text: 如果没有找到你想要的答案，我们随时乐意为你提供帮助！
+    support: 联系客服
+    download: 下载应用
+  sections:
+  - title: 入门
+    items:
+    - q: 如何下载 Budgetelo？
+      a: |-
+        <p>Budgetelo 可在 Google Play 商店和 Apple App Store 下载。只需在设备的应用商店中搜索“Budgetelo”即可。</p>
+    - q: Budgetelo 可以免费使用吗？
+      a: |-
+        <p>可以 - Budgetelo 免费且无广告。免费版涵盖日常预算所需的功能：一个预算（最多两个未关闭账户和 50 个类别）、交易和定期交易、目标、外币账户、云端同步、主屏幕小组件、应用锁、CSV 导出、最多三个提醒，以及当月报告。</p>
+        <p>Budgetelo 高级版是可选订阅，适合需要更多功能的用户：解除上述限制，并提供完整的分析历史、完整的“年度数字”回顾、全部自动分配规则、债务还款规划、云端备份与恢复、“重新开始”以及全部配色主题。按月或按年计费，购买前会在应用内显示价格，可随时取消。</p>
+    - q: 需要创建账户吗？
+      a: |-
+        <p>不需要。点击“无需账户试用”即可立即开始记账 - 此时数据只保存在你的手机上，应用可完全离线使用。请注意，没有账户就没有备份和同步，删除应用会同时删除你的数据。</p>
+        <p>准备好后，可以在应用内创建账户（支持邮箱、Google 或 Apple），之前录入的所有数据都会同步到该账户，之后就能在多台设备上使用 Budgetelo。</p>
+  - title: Budgetelo 高级版
+    items:
+    - q: Budgetelo 高级版包含哪些功能？
+      a: |-
+        <p>高级版解除免费版的限制 - 预算、账户、类别和提醒均不限数量 - 并解锁：所有过往月份的分析报告和跨多个月份的报告、“年度数字”回顾的全部卡片、全部自动分配规则、债务还款规划、预算的云端备份与恢复、“重新开始”，以及包括自定义取色器在内的全部调色板。你可以随时在“更多”中的高级版页面查看当前限额和完整对比。高级版提供按月和按年订阅 - 年度方案折合每月价格明显更低。</p>
+    - q: 如何取消订阅？
+      a: |-
+        <p>订阅由你购买时所用的应用商店管理，因此需要在那里取消：iOS 请前往 <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">Apple 订阅</a>，Android 请前往 <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">Google Play 订阅</a>。取消后将停止下一次续订 - 在已付费周期结束前，你仍可继续使用高级版。请注意，卸载应用或删除 Budgetelo 账户<strong>不会</strong>取消订阅。</p>
+    - q: 订阅结束后我的数据会怎样？
+      a: |-
+        <p>什么都不会消失。你的所有预算、账户、类别、交易和设置都会保持原样 - 即使数量超过了免费版的限制 - 当前使用的配色主题仍然有效，已开启的提醒也会继续触发。你失去的只是执行高级版<em>操作</em>的能力：添加超出免费版限制的内容、打开过往月份的报告、“年度数字”详细卡片和债务还款规划、备份或恢复预算，以及切换到其他调色板。重新订阅后，一切立即恢复可用。</p>
+    - q: 可以在其他设备上使用高级版吗？
+      a: |-
+        <p>可以。你的订阅与购买时使用的 Apple ID 或 Google 账号绑定。在新设备上登录同一账号，打开订阅页面并点击<strong>恢复购买</strong>即可。</p>
+    - q: 可以退款吗？
+      a: |-
+        <p>付款由 Apple 和 Google 处理，因此退款需通过它们办理，而不是通过我们。iOS 用户可在 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> 申请，Android 用户可通过 <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">Google Play 帮助中心</a>申请。如果应用使用中出现问题，请先发邮件至 <a href="mailto:support@budgetelo.com">support@budgetelo.com</a> - 我们更希望帮你解决问题。</p>
+  - title: 安全与隐私
+    items:
+    - q: 我的财务数据安全吗？
+      a: |-
+        <p>安全。你的数据在传输和存储时都会加密 - 无论是在我们的云端，还是在你手机上应用的本地数据库中 - 你还可以用面容 ID、触控 ID、指纹或密码保护应用。我们绝不出售你的数据，也不会将其用于广告；只有运营应用所需的服务提供商会处理这些数据，详见我们的<a href="privacy">隐私政策</a>。</p>
+    - q: 可以关联我的银行账户吗？
+      a: |-
+        <p>目前，Budgetelo 专注于手动记账，让你完全掌控自己的数据。这种方式能最大限度地保障你财务信息的隐私和安全。</p>
+    - q: 删除应用后我的数据会怎样？
+      a: |-
+        <p>如果你有账户，数据不会丢失 - 它们已同步到我们安全的云端。随时重新安装应用并登录，你的预算、交易和目标都会原样保留。</p>
+        <p>如果你在没有账户的情况下使用 Budgetelo，数据只保存在你的手机上，删除应用会将其永久删除。如需保留数据，请先创建账户。</p>
+  - title: 功能与使用
+    items:
+    - q: 可以设置多个储蓄目标吗？
+      a: |-
+        <p>可以！每个类别都可以有自己的目标 - 例如在某个日期前为旅行、应急基金或新车存够一笔钱，或者每月、每年固定存一笔钱。每个类别都会显示距离目标的进度。</p>
+    - q: Budgetelo 提供哪些分析和图表？
+      a: |-
+        <p>好问题！Budgetelo 以直观的方式详细呈现你的支出和收入规律。你会看到美观易懂的图表：按类别细分支出、展示随时间变化的趋势，帮你看清每个月的钱都花到了哪里。这样就能轻松发现消费规律，做出更明智的财务决定。就像口袋里装了一位私人理财分析师！</p>
+    - q: 可以导出我的财务数据吗？
+      a: |-
+        <p>可以。你可以在“更多”→“预算”中打开某个预算的选项，将该预算的所有交易导出为 CSV 文件，并用 Excel、Numbers、Google 表格或其他应用打开。导出功能包含在免费版中。</p>
+  - title: 客服支持
+    items:
+    - q: 遇到问题如何获得帮助？
+      a: |-
+        <p>我们随时为你提供帮助！如果遇到任何问题或有疑问，只需发送邮件至 support@budgetelo.com，我们友好的客服团队会尽快回复你。</p>
+    - q: 有面向新用户的教程吗？
+      a: |-
+        <p>有 - 创建第一个预算后，首页上的“入门指南”卡片会带你完成最初几步：添加账户及其余额、把钱分配到各个类别、记录第一笔支出。此外，界面设计力求让不同经验的用户都能直观上手；如果遇到困难，也可以随时给我们发邮件。</p>
+    - q: 可以建议新功能吗？
+      a: |-
+        <p>我们非常乐意听到你的声音！请将功能建议发送至 feedback@budgetelo.com，或使用应用内的反馈功能。你的建议将帮助塑造 Budgetelo 的未来。</p>
+
+not_found:
+  title: 页面未找到
+  text: 这个页面好像从我们的预算里溜走了！你要找的页面不存在或已被移动。
+  home: 返回首页
+  features: 了解功能
+  suggestions_title: 你可以尝试
+  suggestions:
+    - 检查网址是否有拼写错误
+    - 访问我们的<a href="%BASE%">首页</a>
+    - 了解我们的<a href="%BASE%#features">功能</a>
+    - 从<a href="%BASE%#download">这里</a>下载应用

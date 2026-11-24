@@ -1,0 +1,308 @@
+# Japanese strings — mirrors en.yml key for key. Polite です/ます style.
+# Mockup amounts are in yen at 100× the dollar figures, without decimals.
+
+meta:
+  home:
+    title: Budgetelo - あなたの家計管理アプリ
+    description: Budgetelo は iOS と Android 向けの直感的な家計簿・予算管理アプリです。収入をカテゴリに割り当て、支出を記録し、残りがいくらかをひと目で確認できます。
+  faq:
+    title: よくある質問 - Budgetelo
+    description: Budgetelo についてよくある質問への回答 - 無料プランとプレミアム、アカウント、データのセキュリティ、アプリの機能について。
+  privacy:
+    title: プライバシーポリシー - Budgetelo
+    heading: プライバシーポリシー
+  terms:
+    title: 利用規約 - Budgetelo
+    heading: 利用規約
+  "404":
+    title: ページが見つかりません - Budgetelo
+
+nav:
+  home_label: Budgetelo ホーム
+  main_label: メイン
+  features: 機能
+  how_it_works: 使い方
+  faq: よくある質問
+  contact: お問い合わせ
+  download: ダウンロード
+  cta: アプリを入手
+  theme_toggle: ダークモードを切り替え
+  theme_to_light: ライトモードに切り替え
+  theme_to_dark: ダークモードに切り替え
+  menu: メニュー
+  menu_close: メニューを閉じる
+  language: 言語
+
+banner:
+  text: このページは日本語でもご覧いただけます。
+  action: 日本語で読む
+  close: 閉じる
+
+footer:
+  tagline: お金の計画を、シンプルに落ち着いて - iOS と Android で。
+  product: 製品
+  company: 会社情報
+  legal: 法的情報
+  privacy: プライバシーポリシー
+  terms: 利用規約
+
+store:
+  apple_small: ダウンロード
+  play_small: 手に入れよう
+
+legal:
+  last_modified: 最終更新日
+  effective: 発効日
+  translation_notice: この翻訳は参考のために提供しています。<a href="%EN%">英語版</a>と内容が異なる場合は、英語版が優先されます。
+
+home:
+  hero:
+    eyebrow: iOS と Android の封筒式予算管理
+    title: お金に、
+    title_muted: 計画を。
+    lead: Budgetelo は直感的な家計管理アプリです。収入のすべてにカテゴリを割り当て、支出をその場で記録し、残りがいくらかを常に正確に把握できます。
+    meta:
+      - 基本機能は無料
+      - 広告なし
+      - デバイス間で同期
+
+  features:
+    eyebrow: 機能
+    title: すべてをあるべき場所に
+    lead: Budgetelo の考え方はシンプルです。手元のお金すべてに役割を与えること。アプリがそれをどう支えるかをご紹介します。
+    assign_title: すべてのお金に役割を
+    assign_text: 今月あといくら割り当てられるかがひと目でわかります。カテゴリに自分で配分することも、自動割り当てでワンタップで済ませることもでき、予定が変わればカテゴリ間でお金を移動できます。
+    status_title: 今の状況がすぐわかる
+    status_text: カテゴリごとに目標を設定。使える額、まだ足りない額、使いすぎた所が色ではっきりわかります。
+    add_title: 数秒で取引を記録
+    add_text: 大きなテンキー、カテゴリ・口座・支払先の素早い選択、そしてカテゴリに残る金額のライブプレビュー。
+    charts_title: お金の行き先を見える化
+    charts_text: 収入と支出、カテゴリ、グループ、支払先をわかりやすいグラフで。傾向がひと目でわかります。
+    recurring_title: 定期的な取引
+    recurring_text: 家賃、給与、サブスクリプションは一度設定するだけ。あとはスケジュールどおりに繰り返されます。
+    widget_title: ホーム画面ウィジェット
+    widget_text: アプリを開かずに残高と割り当て待ちの金額を確認できます。
+    lock_title: アプリロック
+    lock_text: 誰かがあなたのスマートフォンを手にしても、予算は見られません。
+    sync_title: クラウド同期
+    sync_text: データは自動でバックアップされ、すべてのデバイスで利用できます。
+
+  analysis:
+    eyebrow: 分析
+    title: お金が本当はどこへ消えているのか
+    lead: 収入と支出、そしてどのカテゴリや支払先が大きな割合を占めているかが、ひと目でわかります。
+    list:
+      - 毎月の収入と支出
+      - 前月との比較
+      - カテゴリ・グループ・支払先ごとの内訳
+      - 予算全体の支出構成
+    note: 今月のレポートは無料です。すべての履歴は Budgetelo プレミアムでご利用いただけます。
+
+  how:
+    eyebrow: 使い方
+    title: 数分で使い始められます
+    steps:
+      - title: ダウンロードして開始
+        text: ストアからアプリを入手してすぐに開始。デバイス間で同期するならアカウントを作成、なしでも使えます。
+      - title: 予算を設定
+        text: テンプレートから始めるか、自分のカテゴリを作り、それぞれに目標を設定します。
+      - title: 記録して貯める
+        text: 支出を記録し、進み具合を確認しながら、貯金が増えていくのを見守りましょう。
+
+  security:
+    eyebrow: セキュリティ
+    title: あなたのデータは、あなたのもの
+    lead: あなたの財務データを最優先で守ります。最先端の暗号化で、情報を安全かつプライベートに保ちます。
+    encryption_title: AES-256 暗号化
+    encryption_text: 通信中も保存時も暗号化されます。
+    selling_title: データを販売しません
+    selling_text: あなたのデータを販売したり、広告に利用したりすることは一切ありません。
+    backup_title: 安全なクラウドバックアップ
+    backup_text: 再インストールしてサインインすれば、すべて元どおりです。
+
+  faq:
+    title: よくある質問
+    cta: すべての質問を見る
+    items:
+      - q: Budgetelo は無料ですか？
+        a: はい。日々の予算管理は無料で、広告もありません。Budgetelo プレミアムは任意のサブスクリプションで、無料プランの上限をなくし、分析の全履歴、返済プランナー、クラウドバックアップ、すべてのテーマが使えるようになります。
+      - q: アカウントは必要ですか？
+        a: いいえ。アカウントなしで始められ、データはお使いのスマートフォンに保存されます。バックアップやデバイス間の同期が必要になったら、いつでもアカウントを作成できます。
+      - q: 銀行口座と連携できますか？
+        a: 完全なコントロールと最大限のプライバシーのために、手動入力に特化しています。
+
+  download:
+    title: 今日から始めましょう
+    text: Budgetelo をダウンロードして、家計を自分でコントロールしましょう。
+
+  contact:
+    title: ご質問やサポートが必要ですか？
+    text: 問題やその他のご質問があれば、お気軽にご連絡ください。サポートいたします。
+
+  mock:
+    home_aria: Budgetelo のホーム画面。合計残高 ¥820,000、割り当て待ち ¥250,000、食費グループのカテゴリとその進み具合が表示されています
+    analysis_aria: Budgetelo の分析画面。収入合計と支出合計、支出の内訳を示すドーナツグラフ、トップカテゴリが表示されています
+    budget_name: 家計の予算
+    month: 2026年9月
+    month_title_html: 9月 <span>2026</span>
+    total_balance: 合計残高
+    balance: ¥820,000
+    balance_html: ¥820,000
+    to_assign: 割り当て待ち
+    assign: ¥250,000
+    assign_html: ¥250,000
+    categories: カテゴリ
+    groups: グループ
+    available: 利用可能
+    col_target: 目標
+    col_allocated_spent: 割り当て済み / 支出済み
+    food: 食費
+    housing: 住居
+    groceries: 食料品
+    groceries_available: ¥170,000
+    groceries_target: ¥150,000
+    groceries_allocated_spent: ¥150,000 / ¥80,000
+    groceries_sub: 食費 · 目標 ¥80,000
+    dining_out: 外食
+    dining_available: ¥10,000
+    dining_target: ¥30,000
+    dining_allocated_spent: ¥25,000 / ¥15,000
+    rent: 家賃/住宅ローン
+    rent_available: ¥100,000
+    rent_target: 10日までに ¥200,000
+    rent_allocated_spent: ¥300,000 / ¥200,000
+    rent_sub: 住居 · 毎月10日支払い
+    maintenance: 維持費
+    maintenance_sub_html: ¥24,000 / ¥20,000 · <em>予算超過</em>
+    maintenance_over: −¥4,000
+    car_insurance: 自動車保険
+    cinema: 映画
+    state_available: 利用可能 · ¥170,000
+    state_short: 目標に不足
+    state_overspent: 超過 · −¥4,000
+    expense: 支出
+    income: 収入
+    transfer: 振替
+    add_amount_html: <span class="sign">−</span><b>¥8,500</b>
+    add_left: このカテゴリに ¥1,500 残ります
+    field_category: カテゴリ
+    field_account: 口座
+    field_payee: 支払先
+    field_date: 日付
+    cash: 現金
+    payee_name: Trattoria Roma
+    date_today: 今日 9月29日
+    breakdown: 支出の内訳
+    payees: 支払先
+    total: 合計
+    expenses_short: 36万円
+    pct_rent: 56%
+    pct_groceries: 22%
+    pct_car_insurance: 14%
+    pct_dining_out: 4%
+    pct_cinema: 3%
+    pct_maintenance: 1%
+    total_income: 収入合計
+    income_amount: ¥650,000
+    income_change: 前月比 変化なし
+    total_expenses: 支出合計
+    expenses_amount: ¥360,000
+    expenses_change: 8月比 −12%
+    top_categories: トップカテゴリ
+    top_rent_sub: 住居 · 55.6%
+    top_rent_amount: ¥200,000
+    top_groceries_sub: 食費 · 22.2%
+    top_groceries_amount: ¥80,000
+    top_insurance_sub: 保険 · 13.9%
+    top_insurance_amount: ¥50,000
+    tab_home: ホーム
+    tab_analysis: 分析
+    tab_history: 履歴
+    tab_more: その他
+
+faq:
+  eyebrow: ヘルプセンター
+  title: よくある質問
+  lead: Budgetelo についてよくある質問への回答をご覧ください。
+  contact:
+    title: まだご不明な点がありますか？
+    text: お探しの答えが見つからなかった場合は、お気軽にお問い合わせください。
+    support: サポートに問い合わせる
+    download: アプリをダウンロード
+  sections:
+  - title: はじめに
+    items:
+    - q: Budgetelo はどこでダウンロードできますか？
+      a: |-
+        <p>Budgetelo は Google Play ストアと Apple App Store の両方でダウンロードできます。お使いのデバイスのアプリストアで「Budgetelo」と検索してください。</p>
+    - q: Budgetelo は無料で使えますか？
+      a: |-
+        <p>はい。Budgetelo は無料で、広告もありません。無料プランで日々の予算管理に必要な機能が揃っています。開いている口座2つまでと50カテゴリまでの予算1つ、取引と定期的な取引、目標、外貨建ての口座、クラウド同期、ホーム画面ウィジェット、アプリロック、CSVエクスポート、リマインダー3件まで、そして今月のレポートが使えます。</p>
+        <p>Budgetelo プレミアムは、もっと使いたい方のための任意のサブスクリプションです。上記の上限がなくなり、分析の全履歴、「1年の数字」のすべてのカード、自動割り当てのすべてのルール、返済プランナー、クラウドバックアップと復元、「新しくやり直す」、すべてのカラーテーマが使えるようになります。月額または年額で、価格は購入前にアプリ内に表示され、いつでも解約できます。</p>
+    - q: アカウントを作成する必要はありますか？
+      a: |-
+        <p>いいえ。「アカウントなしで試す」をタップすれば、すぐに予算管理を始められます。この場合データはスマートフォン内にのみ保存され、アプリは完全にオフラインで動作します。ただし、アカウントがないとバックアップや同期はできないため、アプリを削除するとデータも削除されます。</p>
+        <p>準備ができたら、アプリからアカウントを作成してください（メールアドレス、Google、Apple に対応）。それまでに入力したデータはすべてアカウントに同期され、複数のデバイスで Budgetelo を使えるようになります。</p>
+  - title: Budgetelo プレミアム
+    items:
+    - q: Budgetelo プレミアムには何が含まれますか？
+      a: |-
+        <p>プレミアムでは無料プランの上限がなくなり（予算、口座、カテゴリ、リマインダーが無制限）、さらに次の機能が使えるようになります。過去のすべての月の分析レポートと複数月にわたるレポート、「1年の数字」のすべてのカード、自動割り当てのすべてのルール、返済プランナー、予算のクラウドバックアップと復元、「新しくやり直す」、カスタムカラーピッカーを含むすべてのカラーパレット。現在の上限と詳しい比較は、「その他」のプレミアム画面でいつでも確認できます。月額と年額のサブスクリプションがあり、年額プランは月あたりの料金がかなりお得です。</p>
+    - q: サブスクリプションを解約するには？
+      a: |-
+        <p>サブスクリプションは購入したストアで管理されているため、解約もそちらで行います。iOS では <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">Apple のサブスクリプション</a>、Android では <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">Google Play の定期購入</a> から解約できます。解約すると次回の更新が停止され、支払い済みの期間が終わるまではプレミアムを引き続き利用できます。なお、アプリをアンインストールしたり Budgetelo アカウントを削除したりしても、サブスクリプションは解約<strong>されません</strong>。</p>
+    - q: サブスクリプションが終了するとデータはどうなりますか？
+      a: |-
+        <p>何も消えません。予算、口座、カテゴリ、取引、設定はすべてそのまま残ります（無料プランの上限を超えている場合も同様です）。使用中のカラーテーマも引き続き使え、すでに有効にしているリマインダーも通知され続けます。使えなくなるのはプレミアムの<em>操作</em>です。無料プランの上限を超える追加、過去の月のレポートの表示、「1年の数字」の詳細カードと返済プランナー、予算のバックアップや復元、別のパレットへの切り替えができなくなります。再登録すれば、すぐにすべて使えるようになります。</p>
+    - q: 別のデバイスでもプレミアムを使えますか？
+      a: |-
+        <p>はい。サブスクリプションは購入時の Apple ID または Google アカウントに紐づいています。新しいデバイスで同じアカウントにサインインし、サブスクリプション画面を開いて<strong>購入を復元</strong>をタップしてください。</p>
+    - q: 返金してもらえますか？
+      a: |-
+        <p>お支払いは Apple と Google が処理しているため、返金は当社ではなく各社を通じて行われます。iOS では <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>、Android では <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">Google Play ヘルプ</a> からリクエストしてください。アプリが正しく動作しない場合は、まず <a href="mailto:support@budgetelo.com">support@budgetelo.com</a> までご連絡ください。できる限り解決いたします。</p>
+  - title: セキュリティとプライバシー
+    items:
+    - q: 財務データは安全ですか？
+      a: |-
+        <p>はい。データは通信中も保存時も暗号化されます（当社のクラウドでも、スマートフォン上のアプリのローカルデータベースでも）。また、Face ID、Touch ID、指紋認証、パスコードでアプリを保護できます。あなたのデータを販売したり広告に利用したりすることは一切ありません。データを取り扱うのは、アプリの運営に必要なサービス事業者のみで、<a href="privacy">プライバシーポリシー</a>に記載しています。</p>
+    - q: 銀行口座と連携できますか？
+      a: |-
+        <p>現在、Budgetelo はデータを完全にご自身で管理できるよう、手動入力に特化しています。この方法により、財務情報のプライバシーとセキュリティを最大限に保てます。</p>
+    - q: アプリを削除するとデータはどうなりますか？
+      a: |-
+        <p>アカウントをお持ちの場合、データは安全なクラウドに同期されているため失われません。いつでもアプリを再インストールしてサインインすれば、予算、取引、目標はすべて元どおりです。</p>
+        <p>アカウントなしで Budgetelo を使っている場合、データはスマートフォン内にしかないため、アプリを削除すると完全に消えてしまいます。データを残したい場合は、先にアカウントを作成してください。</p>
+  - title: 機能と使い方
+    items:
+    - q: 貯蓄目標を複数設定できますか？
+      a: |-
+        <p>はい！ カテゴリごとに目標を設定できます。旅行、緊急資金、新車などのために期日までに決まった額を貯めることも、毎月・毎年一定額を積み立てることもできます。各カテゴリには目標までの進み具合が表示されます。</p>
+    - q: どのような分析やグラフがありますか？
+      a: |-
+        <p>良い質問ですね！ Budgetelo では、支出と収入の傾向を詳しく視覚的に把握できます。カテゴリ別の支出内訳、時間の経過による推移、毎月のお金の行き先を、見やすくわかりやすいグラフで確認できます。支出のパターンを簡単に見つけて、より賢いお金の判断ができるようになります。ポケットの中にパーソナルな家計アナリストがいるようなものです！</p>
+    - q: 財務データをエクスポートできますか？
+      a: |-
+        <p>はい。「その他」→「予算」で予算のオプションを開くと、その予算のすべての取引を CSV ファイルとしてエクスポートでき、Excel、Numbers、Google スプレッドシートなどのアプリで開けます。エクスポートは無料プランに含まれています。</p>
+  - title: サポート
+    items:
+    - q: 問題があるときはどうすればよいですか？
+      a: |-
+        <p>お任せください！ 問題やご質問があれば、support@budgetelo.com までメールをお送りください。サポートチームができるだけ早くご返信します。</p>
+    - q: 初めての方向けのガイドはありますか？
+      a: |-
+        <p>はい。最初の予算を作成すると、ホーム画面の「はじめに」カードが最初のステップを案内します。口座と残高の追加、カテゴリへのお金の割り当て、最初の支出の記録です。そのほかの画面も、経験を問わず直感的に使えるようデザインされています。わからないことがあれば、いつでもメールでお問い合わせください。</p>
+    - q: 新機能の提案はできますか？
+      a: |-
+        <p>ユーザーの皆さまの声は大歓迎です！ feedback@budgetelo.com までご要望をお送りいただくか、アプリ内のフィードバック機能をご利用ください。皆さまのご提案が Budgetelo の未来をつくります。</p>
+
+not_found:
+  title: ページが見つかりません
+  text: このページは予算からはみ出してしまったようです！ お探しのページは存在しないか、移動した可能性があります。
+  home: ホームに戻る
+  features: 機能を見る
+  suggestions_title: 次の操作をお試しください
+  suggestions:
+    - URL に誤りがないかご確認ください
+    - <a href="%BASE%">ホームページ</a>にアクセスする
+    - <a href="%BASE%#features">機能</a>について知る
+    - アプリを<a href="%BASE%#download">こちら</a>からダウンロードする

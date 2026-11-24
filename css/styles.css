@@ -690,6 +690,8 @@ h3 {
   font-size: 15px;
   font-weight: 500;
   line-height: 1.3;
+  /* Long single-word names (e.g. Korean with keep-all) must not widen cards. */
+  overflow-wrap: anywhere;
 }
 
 .cat-row .cat-sub {
@@ -1036,6 +1038,16 @@ h3 {
 .m-assign .m-amount small {
   color: inherit;
   font-size: 16px;
+}
+
+/* In the feature card the amount scales down with the card, so long
+   currency strings (₩2,500,000, R$ 2.500,00) fit next to the buttons. */
+.fv-assign {
+  container-type: inline-size;
+}
+
+.fv-assign .m-assign .m-amount {
+  font-size: min(30px, 8.4cqi);
 }
 
 .m-assign .m-btn {
