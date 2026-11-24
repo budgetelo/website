@@ -34,7 +34,7 @@ nav:
   language: Język
 
 banner:
-  text: Ta strona jest dostępna po polsku.
+  text: Ta strona jest dostępna także po polsku.
   action: Czytaj po polsku
   close: Zamknij
 
@@ -62,7 +62,7 @@ home:
     title_muted: z planem.
     lead: Budgetelo to prosta aplikacja do budżetu domowego. Daj każdej złotówce zadanie, zapisuj wydatki na bieżąco i zawsze wiedz, ile Ci zostało.
     meta:
-      - Darmowa podstawa
+      - Darmowa wersja podstawowa
       - Bez reklam
       - Synchronizacja między urządzeniami
 
