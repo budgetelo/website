@@ -1,3 +1,5 @@
+url: https://www.budgetelo.com
+
 include: [".well-known"]
 exclude:
   - Gemfile
@@ -5,6 +7,9 @@ exclude:
   - vendor
   - .bundle
   - .github
+
+plugins:
+  - jekyll-sitemap
 
 # Every page is English unless its front matter says otherwise. Pages of
 # another language live in /<code>/ and set `lang: <code>`. `ref` links the

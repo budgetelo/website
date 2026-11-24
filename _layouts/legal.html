@@ -7,6 +7,10 @@ layout: base
       <h1>{{ t.meta[page.ref].heading }}</h1>
       <p class="last-updated">{{ t.legal.last_modified }}: {{ page.modified }}</p>
       <p class="last-updated">{{ t.legal.effective }}: {{ page.effective }}</p>
+      {%- if page.lang != "en" %}
+      {%- assign english = translations | where: "lang", "en" | first %}
+      <p class="translation-notice">{{ t.legal.translation_notice | replace: "%EN%", english.url | replace: ".html", "" }}</p>
+      {%- endif %}
 {{ content }}
       </article>
     </main>

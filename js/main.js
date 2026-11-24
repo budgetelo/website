@@ -11,13 +11,14 @@ function getSavedTheme() {
   }
 }
 
+// Labels come from data-* attributes so they follow the page's language
 function applyTheme(theme) {
   root.setAttribute("data-theme", theme);
   if (themeToggle) {
-    themeToggle.setAttribute(
-      "aria-label",
-      theme === "dark" ? "Switch to light mode" : "Switch to dark mode"
-    );
+    const label = theme === "dark"
+      ? themeToggle.dataset.labelLight
+      : themeToggle.dataset.labelDark;
+    if (label) themeToggle.setAttribute("aria-label", label);
   }
 }
 
@@ -54,7 +55,10 @@ function setMenuOpen(open) {
   if (!mobileMenuBtn || !navLinks) return;
   navLinks.classList.toggle("active", open);
   mobileMenuBtn.setAttribute("aria-expanded", String(open));
-  mobileMenuBtn.setAttribute("aria-label", open ? "Close menu" : "Menu");
+  const label = open
+    ? mobileMenuBtn.dataset.labelClose
+    : mobileMenuBtn.dataset.labelOpen;
+  if (label) mobileMenuBtn.setAttribute("aria-label", label);
 }
 
 if (mobileMenuBtn && navLinks) {
@@ -143,3 +147,93 @@ faqItems.forEach((item) => {
     }
   });
 });
+
+// Languages ------------------------------------------------------------------
+// Every other language version of this page, from the JSON the layout writes:
+// { "pl": { "html": "pl", "url": "/pl/faq", "text", "action", "close" }, … }
+const pageLang = root.dataset.lang || "en";
+let alternates = {};
+try {
+  const data = document.getElementById("lang-alternates");
+  if (data) alternates = JSON.parse(data.textContent);
+} catch (e) {}
+
+function getSavedLang() {
+  try {
+    return localStorage.getItem("lang");
+  } catch (e) {
+    return null;
+  }
+}
+
+function saveLang(code) {
+  try {
+    localStorage.setItem("lang", code);
+  } catch (e) {}
+}
+
+// GitHub Pages serves the root 404 for every missing path: hand a missing
+// /pl/… page over to the Polish 404.
+if (root.dataset.ref === "404") {
+  const segment = location.pathname.split("/")[1];
+  if (segment && segment !== pageLang && alternates[segment]) {
+    location.replace(alternates[segment].url);
+  }
+}
+
+// Picking a language — in the switcher or the footer — is remembered, so the
+// suggestion banner stops appearing.
+document.querySelectorAll("a[data-lang]").forEach((link) => {
+  link.addEventListener("click", () => saveLang(link.dataset.lang));
+});
+
+// Language switcher: close on outside click and on Escape
+const langSwitcher = document.querySelector(".lang-switcher");
+if (langSwitcher) {
+  document.addEventListener("click", (e) => {
+    if (langSwitcher.open && !langSwitcher.contains(e.target)) {
+      langSwitcher.open = false;
+    }
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && langSwitcher.open) {
+      langSwitcher.open = false;
+      langSwitcher.querySelector("summary").focus();
+    }
+  });
+}
+
+// Suggest the visitor's language once: the first browser language the site
+// has (pt-PT → pt, zh-TW → zh), if it is not the page's. Never redirects.
+function preferredLang() {
+  const prefs = navigator.languages && navigator.languages.length
+    ? navigator.languages
+    : [navigator.language || ""];
+  for (const pref of prefs) {
+    const code = pref.toLowerCase().split("-")[0];
+    if (code === pageLang || alternates[code]) return code;
+  }
+  return null;
+}
+
+const banner = document.getElementById("lang-banner");
+if (banner && root.dataset.ref !== "404" && !getSavedLang()) {
+  const code = preferredLang();
+  const target = code && code !== pageLang ? alternates[code] : null;
+  if (target) {
+    banner.setAttribute("lang", target.html);
+    banner.setAttribute("aria-label", target.text);
+    banner.querySelector(".lang-banner-text").textContent = target.text;
+    const action = banner.querySelector(".lang-banner-action");
+    action.textContent = target.action;
+    action.href = target.url;
+    action.addEventListener("click", () => saveLang(code));
+    const close = banner.querySelector(".lang-banner-close");
+    close.setAttribute("aria-label", target.close);
+    close.addEventListener("click", () => {
+      saveLang(pageLang);
+      banner.hidden = true;
+    });
+    banner.hidden = false;
+  }
+}

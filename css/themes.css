@@ -93,6 +93,38 @@
   --font-body: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
+/* Japanese, Korean and Chinese: Geist and Bricolage Grotesque have no CJK
+   glyphs, so name a regional system font after them — otherwise the browser
+   picks one that may draw the wrong regional forms. Latin text and digits
+   keep the brand fonts. */
+:root:lang(ja) {
+  --cjk: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo;
+}
+
+:root:lang(ko) {
+  --cjk: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic";
+}
+
+:root:lang(zh) {
+  --cjk: "PingFang SC", "Noto Sans SC", "Microsoft YaHei";
+}
+
+:root:lang(ja),
+:root:lang(ko),
+:root:lang(zh) {
+  --font-display: "Bricolage Grotesque", "Geist", var(--cjk), system-ui, sans-serif;
+  --font-body: "Geist", var(--cjk), system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* Korean breaks between words, Japanese keeps its punctuation rules */
+:lang(ko) {
+  word-break: keep-all;
+}
+
+:lang(ja) {
+  line-break: strict;
+}
+
 [data-theme="dark"] {
   color-scheme: dark;
 

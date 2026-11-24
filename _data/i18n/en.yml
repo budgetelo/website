@@ -27,7 +27,18 @@ nav:
   download: Download
   cta: Get the app
   theme_toggle: Toggle dark mode
+  theme_to_light: Switch to light mode
+  theme_to_dark: Switch to dark mode
   menu: Menu
+  menu_close: Close menu
+  language: Language
+
+# Shown in THIS language to visitors whose browser prefers it while they
+# read the site in another one.
+banner:
+  text: This page is also available in English.
+  action: Read in English
+  close: Close
 
 footer:
   tagline: A calm, simple way to plan your money - on iOS and Android.
@@ -44,6 +55,8 @@ store:
 legal:
   last_modified: Last modified
   effective: Effective date
+  # Shown above translated legal pages only. %EN% is the English page's URL.
+  translation_notice: This translation is provided for convenience only. If it differs from the <a href="%EN%">English version</a>, the English version prevails.
 
 home:
   hero:

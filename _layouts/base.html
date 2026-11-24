@@ -1,7 +1,7 @@
 {%- include setup.html -%}
 {%- assign meta = t.meta[page.ref] -%}
 <!DOCTYPE html>
-<html lang="{{ language.html }}">
+<html lang="{{ language.html }}" data-lang="{{ page.lang }}" data-ref="{{ page.ref }}">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -11,6 +11,19 @@
       name="description"
       content="{{ meta.description }}"
     />
+    {%- endif %}
+    {%- if page.ref == "404" %}
+    <meta name="robots" content="noindex" />
+    {%- else %}
+    <link rel="canonical" href="{{ site.url }}{{ page.url | replace: ".html", "" }}" />
+    {%- for l in site.data.languages %}
+    {%- assign p = translations | where: "lang", l.code | first %}
+    {%- if p %}
+    <link rel="alternate" hreflang="{{ l.html }}" href="{{ site.url }}{{ p.url | replace: ".html", "" }}" />
+    {%- endif %}
+    {%- endfor %}
+    {%- assign p = translations | where: "lang", "en" | first %}
+    <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ p.url | replace: ".html", "" }}" />
     {%- endif %}
     <script>
       (function () {
@@ -37,6 +50,32 @@
     {%- include nav.html %}
 {{ content }}
     {%- include footer.html %}
+
+    <div class="lang-banner" id="lang-banner" role="region" hidden>
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+      <p class="lang-banner-text"></p>
+      <a class="btn btn-primary btn-sm lang-banner-action" href="/"></a>
+      <button class="icon-btn lang-banner-close" type="button">
+        <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    {%- comment -%}
+      For the language banner: every other language version of this page,
+      with the banner's text in that language.
+    {%- endcomment %}
+    <script type="application/json" id="lang-alternates">
+      {
+      {%- assign sep = "" -%}
+      {%- for l in site.data.languages -%}
+        {%- assign p = translations | where: "lang", l.code | first -%}
+        {%- if p and l.code != page.lang -%}
+          {%- assign lt = site.data.i18n[l.code] -%}
+          {{ sep }}"{{ l.code }}": {"html": {{ l.html | jsonify }}, "url": {{ p.url | replace: ".html", "" | jsonify }}, "text": {{ lt.banner.text | jsonify }}, "action": {{ lt.banner.action | jsonify }}, "close": {{ lt.banner.close | jsonify }}}
+          {%- assign sep = ", " -%}
+        {%- endif -%}
+      {%- endfor -%}
+      }
+    </script>
 
     <script src="/js/main.js"></script>
   </body>
