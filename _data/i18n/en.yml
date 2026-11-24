@@ -8,6 +8,7 @@ meta:
     description: Budgetelo is an intuitive personal budgeting app for iOS and Android. Assign your income to categories, track spending and see exactly what's left.
   faq:
     title: FAQ - Budgetelo
+    description: Answers to the most common questions about Budgetelo - the free plan and Premium, accounts, data security and the app's features.
   privacy:
     title: Privacy Policy - Budgetelo
     heading: Privacy Policy
@@ -251,7 +252,7 @@ faq:
   - title: Budgetelo Premium
     items:
     - q: What does Budgetelo Premium include?
-      a: "<p>Premium removes the free plan's limits - unlimited budgets, accounts, categories and reminders - and unlocks: analytics reports for every past month and the reports that span several months, all cards of the Year in numbers review, every auto-allocate rule, the debt payoff planner, cloud backup and restore for your budgets, Make a Fresh Start, and every color palette including the custom color picker. You can always see your current limits and the full comparison under More → Subscription. It's available as a monthly or yearly subscription - the yearly plan works out significantly cheaper per month.</p>"
+      a: "<p>Premium removes the free plan's limits - unlimited budgets, accounts, categories and reminders - and unlocks: analytics reports for every past month and the reports that span several months, all cards of the Year in numbers review, every auto-allocate rule, the debt payoff planner, cloud backup and restore for your budgets, Make a Fresh Start, and every color palette including the custom color picker. You can always see your current limits and the full comparison on the Premium screen under More. It's available as a monthly or yearly subscription - the yearly plan works out significantly cheaper per month.</p>"
     - q: How do I cancel my subscription?
       a: '<p>Subscriptions are managed by the store you bought from, so you cancel there: <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">Apple subscriptions</a> on iOS, or <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">Google Play subscriptions</a> on Android. Cancelling stops the next renewal - you keep Premium until the end of the period you''ve already paid for. Note that uninstalling the app or deleting your Budgetelo account does <strong>not</strong> cancel a subscription.</p>'
     - q: What happens to my data if my subscription ends?
