@@ -3,8 +3,8 @@ layout: legal
 lang: pl
 ref: privacy
 permalink: /pl/privacy
-modified: 24 listopada 2026
-effective: 24 listopada 2026
+modified: 13 grudnia 2026
+effective: 13 grudnia 2026
 ---
       <section class="legal-section">
         <h2>1. Wprowadzenie</h2>
@@ -36,7 +36,7 @@ effective: 24 listopada 2026
           urządzeniu zostaną przesłane na nowe konto, aby można je było
           synchronizować. Nawet bez konta Aplikacja może przesyłać ograniczone
           dane opisane poniżej w częściach „Dane o zakupach i subskrypcji”,
-          „Dane dziennika” i „Kursy walut”.
+          „Dane dziennika”, „Analityka użycia” i „Kursy walut”.
         </p>
 
         <h3>Dane osobowe</h3>
@@ -108,7 +108,24 @@ effective: 24 listopada 2026
           Dane dziennika mogą obejmować m.in. adres IP Twojego urządzenia, model
           urządzenia, wersję systemu operacyjnego, konfigurację Aplikacji w
           danym momencie oraz datę i godzinę zdarzenia. Dane dziennika nie
-          zawierają treści Twojego budżetu.
+          zawierają treści Twojego budżetu. Jeśli jesteś zalogowany, obejmują też identyfikator Twojego konta.
+        </p>
+
+        <h3>Analityka użycia</h3>
+        <p>
+          Aplikacja przesyła anonimowe dane o użyciu do PostHog, abyśmy mogli zrozumieć, z których funkcji się korzysta, i ulepszać Aplikację. Obejmują one:
+        </p>
+        <ul>
+          <li>otwierane przez Ciebie ekrany</li>
+          <li>czynności, takie jak „dodano transakcję” lub „utworzono budżet”, wraz z ich rodzajem, ale nigdy z kwotą ani nazwą</li>
+          <li>informację, czy masz Premium i czy korzystasz z Aplikacji bez konta, oraz język Aplikacji</li>
+          <li>dane techniczne dodawane automatycznie do każdego zdarzenia: wersję Aplikacji i sposób jej instalacji (sklep, wersja testowa lub inne źródło), wersję systemu operacyjnego, producenta, model i typ urządzenia, rozmiar ekranu, język i region systemu, strefę czasową, rodzaj sieci (Wi-Fi lub komórkowa) oraz, na Androidzie, nazwę operatora sieci komórkowej</li>
+        </ul>
+        <p>
+          Zdarzenia są grupowane według losowego identyfikatora zapisanego na Twoim urządzeniu i losowego identyfikatora sesji. Żaden z nich nie pochodzi od Twojego konta. Nie zbieramy Twoich kwot, sald, nazw kont, kategorii ani kontrahentów, notatek ani adresu e-mail i nie łączymy tych danych z Twoim kontem. Adresy IP są odrzucane.
+        </p>
+        <p>
+          <strong>Masz prawo w każdej chwili wnieść sprzeciw</strong> wobec tego przetwarzania, pisząc na adres <a href="mailto:support@budgetelo.com">support@budgetelo.com</a>. Ponieważ dane nie są powiązane z Tobą ani z Twoim kontem, nie jesteśmy w stanie ustalić, które zdarzenia należą do Ciebie (art. 11 RODO).
         </p>
 
         <h3>Kursy walut</h3>
@@ -147,6 +164,9 @@ effective: 24 listopada 2026
             <strong>Poprawiać działanie Aplikacji:</strong> diagnozować awarie,
             błędy i problemy z wydajnością, aby usuwać usterki techniczne i
             zapewniać płynniejsze, bardziej niezawodne działanie
+          </li>
+          <li>
+            <strong>Ulepszać Aplikację:</strong> dowiadywać się z anonimowej analityki użycia, z których funkcji i ekranów korzystają użytkownicy, aby decydować, co ulepszyć
           </li>
           <li>
             <strong>Świadczyć usługi:</strong> umożliwiać korzystanie z
@@ -202,7 +222,7 @@ effective: 24 listopada 2026
             <strong>Prawnie uzasadniony interes (art. 6 ust. 1 lit. f):</strong>
             zapewnianie bezpieczeństwa Aplikacji, zapobieganie oszustwom i
             nadużyciom oraz diagnozowanie awarii, błędów i problemów z
-            wydajnością w celu ulepszania Aplikacji
+            wydajnością w celu ulepszania Aplikacji. Obejmuje to także anonimową analitykę użycia, dzięki której wiemy, jak korzysta się z Aplikacji. Możesz w każdej chwili wnieść sprzeciw wobec tego przetwarzania (zob. punkt 11)
           </li>
           <li>
             <strong>Zgoda (art. 6 ust. 1 lit. a):</strong> tam, gdzie o nią
@@ -228,6 +248,9 @@ effective: 24 listopada 2026
           usług. Możesz zaakceptować lub odrzucić te pliki cookie i wiedzieć,
           kiedy są wysyłane na Twoje urządzenie. Jeśli odrzucisz pliki cookie,
           niektóre części usługi mogą być niedostępne.
+        </p>
+        <p>
+          Na potrzeby analityki użycia Aplikacja zapisuje na Twoim urządzeniu losowy identyfikator opisany powyżej w części „Analityka użycia”. Nie służy on do reklam ani do śledzenia Cię w innych aplikacjach lub na stronach internetowych.
         </p>
       </section>
 
@@ -262,6 +285,9 @@ effective: 24 listopada 2026
             (<a href="https://sentry.io/privacy/" target="_blank" rel="noopener">polityka prywatności</a>)
           </li>
           <li>
+            <strong>PostHog</strong> — anonimowa analityka użycia, przechowywana na serwerach we Frankfurcie w Niemczech (<a href="https://posthog.com/privacy" target="_blank" rel="noopener">polityka prywatności</a>)
+          </li>
+          <li>
             <strong>Google</strong> i <strong>Apple</strong> — logowanie, jeśli
             wybierzesz logowanie przez Google lub Apple
             (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a>,
@@ -294,6 +320,9 @@ effective: 24 listopada 2026
           Privacy Framework) — wraz z umowami powierzenia przetwarzania danych
           zawartymi z każdym dostawcą.
         </p>
+        <p>
+          PostHog przechowuje dane analityki użycia w UE (Frankfurt, Niemcy). Jeśli dostęp do nich może następować spoza EOG, obowiązują te same zabezpieczenia.
+        </p>
       </section>
 
       <section class="legal-section">
@@ -325,6 +354,9 @@ effective: 24 listopada 2026
           podatkowe i rachunkowe, także po usunięciu Twojego konta. Jest ona
           przechowywana wyłącznie w celu wypełnienia tego obowiązku prawnego i
           nie jest wykorzystywana w żadnym innym celu.
+        </p>
+        <p>
+          Dane analityki użycia przechowujemy przez 12 miesięcy, a potem są automatycznie usuwane.
         </p>
       </section>
 
@@ -362,6 +394,9 @@ effective: 24 listopada 2026
           nie są przechowywane na naszych serwerach. Możesz je usunąć w każdej
           chwili za pomocą opcji <strong>Więcej → Wyczyść dane lokalne</strong>
           lub usuwając Aplikację.
+        </p>
+        <p>
+          Anonimowe dane analityki użycia nie są powiązane z Twoim kontem, więc nie możemy ich odnaleźć i usunąć na żądanie. Są automatycznie usuwane po 12 miesiącach.
         </p>
 
         <p>Pamiętaj o następujących ważnych kwestiach:</p>
@@ -473,7 +508,7 @@ effective: 24 listopada 2026
           Możemy od czasu do czasu aktualizować naszą Politykę prywatności,
           dlatego zachęcamy do regularnego sprawdzania tej strony. O wszelkich
           zmianach poinformujemy, publikując nową Politykę prywatności na tej
-          stronie. Niniejsza Polityka obowiązuje od 24 listopada 2026 r.
+          stronie. Niniejsza Polityka obowiązuje od 13 grudnia 2026 r.
         </p>
       </section>
 
@@ -483,5 +518,8 @@ effective: 24 listopada 2026
           Jeśli masz pytania lub sugestie dotyczące naszej Polityki
           prywatności, napisz do nas na adres
           <a href="mailto:support@budgetelo.com">support@budgetelo.com</a>.
+        </p>
+        <p>
+          Administratorem Twoich danych osobowych jest <strong>Paweł Dobrowolski</strong>.
         </p>
       </section>
